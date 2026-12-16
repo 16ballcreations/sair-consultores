@@ -1,0 +1,257 @@
+---
+/* Generado por html-a-vitrina (planes/plataforma-16bc/herramientas) a partir de la
+   página estática. Los textos salen del módulo de contenido de Vitrina:
+   src/contenido/paginas/inicio.ts y la semilla. */
+import { contenido, saltos } from '16bc-plataforma/contenido';
+import { enLinea } from '../datos/contenido';
+
+export const prerender = false;
+
+const [seo, portada, loQueHacemos, porQueSair, nuestraHistoria, comoTrabajamos, elPodcastDeSairConsultor, hemosTrabajadoJuntoA, conversemos, pie] = (await Promise.all(
+  [["inicio","seo"],["inicio","portada"],["inicio","loQueHacemos"],["inicio","porQueSair"],["inicio","nuestraHistoria"],["inicio","comoTrabajamos"],["inicio","elPodcastDeSairConsultor"],["inicio","hemosTrabajadoJuntoA"],["inicio","conversemos"],["sitio","pie"]].map(([p, b]) => contenido(Astro, p as never, b as never)),
+)) as any[];
+void saltos; void enLinea;
+---
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{seo.titulo}</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content={seo.descripcion}>
+<meta name="theme-color" content="#2E0B52">
+<meta property="og:type" content="website">
+<meta property="og:title" content={seo.titulo}>
+<meta property="og:description" content={seo.descripcion}>
+<meta property="og:image" content="https://16ballcreations.github.io/sair-consultores/assets/img/logo-sair-violeta.jpg">
+<link rel="icon" href="assets/img/logo-sair-violeta.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/sair.css">
+<link rel="stylesheet" href="assets/css/sitio.css?v=1.2">
+</head>
+<body>
+
+<header class="barra">
+  <div class="envolver">
+    <a class="marca" href="#inicio" aria-label="SAIR Consultores, inicio">
+      <img src="assets/img/logo-sair-violeta.jpg" alt="" width="40" height="40">
+      <span><b>SAIR Consultores</b><small>Soluciones Académicas Innovadoras y Responsables</small></span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a href="servicios/">Servicios</a>
+      <a href="nosotros/">Nosotros</a>
+      <a href="educultec/">EDUCULTEC</a>
+      <a class="btn btn-borde" href="#contacto">Conversemos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- portada -->
+  <section class="portada sobre-oscuro" {...portada.$()}>
+    <div class="envolver">
+      <div>
+        <p class="kicker"><svg class="px" viewBox="0 0 44 30" aria-hidden="true"><rect x="0" y="19" width="10.5" height="10.5" rx=".6"/><rect x="13.5" y="8.1" width="11.25" height="21.4" rx=".6"/><rect x="24.5" y="18.9" width="10.15" height="10.6" rx=".6"/><rect x="27.5" y="0" width="16.2" height="15.75" rx=".6"/></svg><span {...portada.$('rotulo')}>{portada.rotulo}</span></p>
+        <h1 {...portada.$('titulo')}>{portada.titulo}</h1>
+        <p class="entrada" {...portada.$('entrada')}>{portada.entrada}</p>
+        <div class="acciones">
+          <a class="btn btn-accion" href="#contacto" {...portada.$('boton1')}>{portada.boton1}</a>
+          <a class="enlace" href="servicios/" {...portada.$('boton2')}>{portada.boton2}</a>
+        </div>
+        <ul class="prueba" aria-label="SAIR en datos">
+          <li><span {...portada.$('detalle1')} set:html={enLinea(portada.detalle1)}></span></li>
+          <li><span {...portada.$('detalle2')} set:html={enLinea(portada.detalle2)}></span></li>
+          <li><span {...portada.$('detalle3')} set:html={enLinea(portada.detalle3)}></span></li>
+        </ul>
+      </div>
+      <div class="escena" aria-hidden="true">
+        <div class="halo"></div>
+        <div class="centro"><img src="assets/img/logo-sair-violeta.jpg" alt="" width="900" height="900"></div>
+        <span class="burbuja b1" {...portada.$('detalle4')}>{portada.detalle4}</span>
+        <span class="burbuja b2" {...portada.$('detalle5')}>{portada.detalle5}</span>
+        <span class="burbuja b3" {...portada.$('detalle6')}>{portada.detalle6}</span>
+        <span class="burbuja b4" {...portada.$('detalle7')}>{portada.detalle7}</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- servicios -->
+  <section class="bloque" id="servicios" {...loQueHacemos.$()}>
+    <div class="envolver">
+      <div class="encabezado">
+        <p class="etiqueta" {...loQueHacemos.$('rotulo')}>{loQueHacemos.rotulo}</p>
+        <h2 {...loQueHacemos.$('titulo')}>{loQueHacemos.titulo}</h2>
+        <p {...loQueHacemos.$('texto1')}>{loQueHacemos.texto1}</p>
+      </div>
+      <div class="fila-wrap">
+        <button class="flecha izq" type="button" aria-label="Ver servicios anteriores"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <div class="fila" id="fila">
+          <a class="servicio" href="servicios/cursos-virtuales/"><div class="ico"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M10 8.5l4 2-4 2z"/></svg></div><h3 {...loQueHacemos.$('subtitulo1')}>{loQueHacemos.subtitulo1}</h3><p {...loQueHacemos.$('texto2')}>{loQueHacemos.texto2}</p><span class="ver">Ver más →</span></a>
+          <a class="servicio" href="servicios/diseno-instruccional/"><div class="ico"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h3 {...loQueHacemos.$('subtitulo2')}>{loQueHacemos.subtitulo2}</h3><p {...loQueHacemos.$('texto3')}>{loQueHacemos.texto3}</p><span class="ver">Ver más →</span></a>
+          <a class="servicio" href="servicios/plataformas-de-aprendizaje/"><div class="ico"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></div><h3 {...loQueHacemos.$('subtitulo3')}>{loQueHacemos.subtitulo3}</h3><p {...loQueHacemos.$('texto4')}>{loQueHacemos.texto4}</p><span class="ver">Ver más →</span></a>
+          <a class="servicio" href="servicios/formacion-docente/"><div class="ico"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3 3 0 010 6M18 14c2 .7 3 2.8 3 6"/></svg></div><h3 {...loQueHacemos.$('subtitulo4')}>{loQueHacemos.subtitulo4}</h3><p {...loQueHacemos.$('texto5')}>{loQueHacemos.texto5}</p><span class="ver">Ver más →</span></a>
+          <a class="servicio" href="servicios/consultoria/"><div class="ico"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg></div><h3 {...loQueHacemos.$('subtitulo5')}>{loQueHacemos.subtitulo5}</h3><p {...loQueHacemos.$('texto6')}>{loQueHacemos.texto6}</p><span class="ver">Ver más →</span></a>
+          <a class="servicio" href="servicios/investigacion/"><div class="ico"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 012-2h12v18H6a2 2 0 01-2-2z"/><path d="M4 17a2 2 0 012-2h12M9 7h5"/></svg></div><h3 {...loQueHacemos.$('subtitulo6')}>{loQueHacemos.subtitulo6}</h3><p {...loQueHacemos.$('texto7')}>{loQueHacemos.texto7}</p><span class="ver">Ver más →</span></a>
+        </div>
+        <button class="flecha der" type="button" aria-label="Ver más servicios"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- razones -->
+  <section class="bloque blanco" {...porQueSair.$()}>
+    <div class="envolver">
+      <div class="encabezado">
+        <p class="etiqueta" {...porQueSair.$('rotulo')}>{porQueSair.rotulo}</p>
+        <h2 {...porQueSair.$('titulo')}>{porQueSair.titulo}</h2>
+      </div>
+      <div class="razones">
+        <div class="razon"><p class="letra">S</p><h3 {...porQueSair.$('subtitulo1')}>{porQueSair.subtitulo1}</h3><p {...porQueSair.$('texto1')}>{porQueSair.texto1}</p></div>
+        <div class="razon"><p class="letra">A</p><h3 {...porQueSair.$('subtitulo2')}>{porQueSair.subtitulo2}</h3><p {...porQueSair.$('texto2')}>{porQueSair.texto2}</p></div>
+        <div class="razon"><p class="letra">I</p><h3 {...porQueSair.$('subtitulo3')}>{porQueSair.subtitulo3}</h3><p {...porQueSair.$('texto3')}>{porQueSair.texto3}</p></div>
+        <div class="razon"><p class="letra">R</p><h3 {...porQueSair.$('subtitulo4')}>{porQueSair.subtitulo4}</h3><p {...porQueSair.$('texto4')}>{porQueSair.texto4}</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- historia -->
+  <section class="bloque" id="nosotros" {...nuestraHistoria.$()}>
+    <div class="envolver historia">
+      <div>
+        <p class="etiqueta" {...nuestraHistoria.$('rotulo')}>{nuestraHistoria.rotulo}</p>
+        <h2 class="titulo" {...nuestraHistoria.$('titulo')}>{nuestraHistoria.titulo}</h2>
+        <p {...nuestraHistoria.$('texto1')}>{nuestraHistoria.texto1}</p>
+        <p {...nuestraHistoria.$('texto2')}>{nuestraHistoria.texto2}</p>
+        <a class="enlace-mas" href="nosotros/" {...nuestraHistoria.$('boton1')}>{nuestraHistoria.boton1}</a>
+        <ul class="paises" aria-label="Los caminos de los fundadores">
+          <li {...nuestraHistoria.$('item1')}>{nuestraHistoria.item1}</li><li {...nuestraHistoria.$('item2')}>{nuestraHistoria.item2}</li><li {...nuestraHistoria.$('item3')}>{nuestraHistoria.item3}</li><li class="aqui" {...nuestraHistoria.$('item4')}>{nuestraHistoria.item4}</li>
+        </ul>
+      </div>
+      <div class="servilleta">
+        <div class="iniciales" aria-label="Las iniciales que formaron SAIR">
+          <span style="background:var(--sair-noche)">S</span><span style="background:var(--sair-violeta)">A</span><span style="background:var(--sair-ciruela)">I</span><span style="background:var(--sair-turquesa-osc)">R</span>
+        </div>
+        <blockquote {...nuestraHistoria.$('cita')}>{nuestraHistoria.cita}</blockquote>
+        <cite {...nuestraHistoria.$('firma')}>{nuestraHistoria.firma}</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- cómo trabajamos -->
+  <section class="bloque blanco" {...comoTrabajamos.$()}>
+    <div class="envolver">
+      <div class="encabezado">
+        <p class="etiqueta" {...comoTrabajamos.$('rotulo')}>{comoTrabajamos.rotulo}</p>
+        <h2 {...comoTrabajamos.$('titulo')}>{comoTrabajamos.titulo}</h2>
+      </div>
+      <ol class="pasos">
+        <li><h3 {...comoTrabajamos.$('subtitulo1')}>{comoTrabajamos.subtitulo1}</h3><p {...comoTrabajamos.$('texto1')}>{comoTrabajamos.texto1}</p></li>
+        <li><h3 {...comoTrabajamos.$('subtitulo2')}>{comoTrabajamos.subtitulo2}</h3><p {...comoTrabajamos.$('texto2')}>{comoTrabajamos.texto2}</p></li>
+        <li><h3 {...comoTrabajamos.$('subtitulo3')}>{comoTrabajamos.subtitulo3}</h3><p {...comoTrabajamos.$('texto3')}>{comoTrabajamos.texto3}</p></li>
+        <li><h3 {...comoTrabajamos.$('subtitulo4')}>{comoTrabajamos.subtitulo4}</h3><p {...comoTrabajamos.$('texto4')}>{comoTrabajamos.texto4}</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- EDUCULTEC -->
+  <section class="bloque" id="educultec" {...elPodcastDeSairConsultor.$()}>
+    <div class="envolver">
+      <div class="podcast sobre-oscuro">
+        <div>
+          <p class="etiqueta" {...elPodcastDeSairConsultor.$('rotulo')}>{elPodcastDeSairConsultor.rotulo}</p>
+          <h2 {...elPodcastDeSairConsultor.$('titulo')}>{elPodcastDeSairConsultor.titulo}</h2>
+          <p {...elPodcastDeSairConsultor.$('texto1')}>{elPodcastDeSairConsultor.texto1}</p>
+          <div class="acciones">
+            <a class="btn btn-accion" href="https://www.youtube.com/@sairconsultores" rel="noopener" target="_blank" {...elPodcastDeSairConsultor.$('boton1')}>{elPodcastDeSairConsultor.boton1}</a>
+            <a class="btn btn-borde" href="educultec/" {...elPodcastDeSairConsultor.$('boton2')}>{elPodcastDeSairConsultor.boton2}</a>
+          </div>
+        </div>
+        <div class="cifras">
+          <div><b {...elPodcastDeSairConsultor.$('dato1')}>{elPodcastDeSairConsultor.dato1}</b><span {...elPodcastDeSairConsultor.$('detalle1')}>{elPodcastDeSairConsultor.detalle1}</span></div>
+          <div><b {...elPodcastDeSairConsultor.$('dato2')}>{elPodcastDeSairConsultor.dato2}</b><span {...elPodcastDeSairConsultor.$('detalle2')}>{elPodcastDeSairConsultor.detalle2}</span></div>
+          <div><b {...elPodcastDeSairConsultor.$('dato3')}>{elPodcastDeSairConsultor.dato3}</b><span {...elPodcastDeSairConsultor.$('detalle3')}>{elPodcastDeSairConsultor.detalle3}</span></div>
+          <div><b {...elPodcastDeSairConsultor.$('dato4')}>{elPodcastDeSairConsultor.dato4}</b><span {...elPodcastDeSairConsultor.$('detalle4')}>{elPodcastDeSairConsultor.detalle4}</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- aliados -->
+  <section class="bloque blanco" {...hemosTrabajadoJuntoA.$()}>
+    <div class="envolver">
+      <div class="encabezado">
+        <p class="etiqueta" {...hemosTrabajadoJuntoA.$('rotulo')}>{hemosTrabajadoJuntoA.rotulo}</p>
+        <h2 {...hemosTrabajadoJuntoA.$('titulo')}>{hemosTrabajadoJuntoA.titulo}</h2>
+      </div>
+      <ul class="aliados">
+        <li><b {...hemosTrabajadoJuntoA.$('dato1')}>{hemosTrabajadoJuntoA.dato1}</b><span {...hemosTrabajadoJuntoA.$('detalle1')}>{hemosTrabajadoJuntoA.detalle1}</span></li>
+        <li><b {...hemosTrabajadoJuntoA.$('dato2')}>{hemosTrabajadoJuntoA.dato2}</b><span {...hemosTrabajadoJuntoA.$('detalle2')}>{hemosTrabajadoJuntoA.detalle2}</span></li>
+        <li><b {...hemosTrabajadoJuntoA.$('dato3')}>{hemosTrabajadoJuntoA.dato3}</b><span {...hemosTrabajadoJuntoA.$('detalle3')}>{hemosTrabajadoJuntoA.detalle3}</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- contacto -->
+  <section class="bloque" id="contacto" {...conversemos.$()}>
+    <div class="envolver contacto">
+      <div class="datos">
+        <p class="etiqueta" {...conversemos.$('rotulo')}>{conversemos.rotulo}</p>
+        <h2 class="titulo" {...conversemos.$('titulo')}>{conversemos.titulo}</h2>
+        <p {...conversemos.$('texto1')}>{conversemos.texto1}</p>
+        <ul class="medios">
+          <li><a href="mailto:ivonneharvey@gmail.com"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span>ivonneharvey@gmail.com<small>Correo</small></span></a></li>
+          <li><a href="https://wa.me/51927174877" rel="noopener" target="_blank"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1121 11.5z"/></svg></span><span>+51 927 174 877<small>WhatsApp</small></span></a></li>
+        </ul>
+      </div>
+      <form class="form" id="formulario" novalidate>
+        <div><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" autocomplete="name" required></div>
+        <div><label for="f-institucion">Institución <small>(opcional)</small></label><input id="f-institucion" name="institucion" autocomplete="organization"></div>
+        <div><label for="f-correo">Correo</label><input id="f-correo" name="correo" type="email" autocomplete="email" required></div>
+        <div><label for="f-telefono">Teléfono o WhatsApp <small>(opcional)</small></label><input id="f-telefono" name="telefono" type="tel" autocomplete="tel"></div>
+        <div class="ancho"><label for="f-tema">¿En qué podemos ayudarle?</label>
+          <select id="f-tema" name="tema">
+            <option>Cursos virtuales</option><option>Diseño instruccional</option><option>Plataformas de aprendizaje</option>
+            <option>Formación docente</option><option>Consultoría</option><option>Investigación</option><option>EDUCULTEC</option><option>Otro</option>
+          </select></div>
+        <div class="ancho"><label for="f-mensaje">Mensaje</label><textarea id="f-mensaje" name="mensaje" required placeholder="Cuéntenos brevemente su proyecto o su necesidad"></textarea></div>
+        <input class="oculto" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="ancho pie-form">
+          <button class="btn btn-accion" type="submit">Enviar mensaje</button>
+          <p class="estado" id="estado" role="status"></p>
+        </div>
+        <p class="ancho nota">Usamos sus datos solo para responderle.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie" {...pie.$()}>
+  <div class="envolver">
+    <div>
+      <a class="marca" href="#inicio"><img src="assets/img/logo-sair-violeta.jpg" alt="" width="40" height="40"><span><b>SAIR Consultores</b><small>Soluciones Académicas Innovadoras y Responsables</small></span></a>
+      <p {...pie.$('texto1')}>{pie.texto1}</p>
+    </div>
+    <div>
+      <h3>Explorar</h3>
+      <ul><li><a href="servicios/">Servicios</a></li><li><a href="nosotros/">Nosotros</a></li><li><a href="educultec/">EDUCULTEC</a></li><li><a href="#contacto">Contacto</a></li><li><a href="marca/">Manual de marca</a></li></ul>
+    </div>
+    <div>
+      <h3>Síganos</h3>
+      <ul>
+        <li><a href="https://www.linkedin.com/company/sair-consultores/" rel="noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/sairconsultores_eirl/" rel="noopener" target="_blank">Instagram</a></li>
+        <li><a href="https://www.facebook.com/sairconsultores" rel="noopener" target="_blank">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@sairconsultores" rel="noopener" target="_blank">YouTube</a></li>
+      </ul>
+    </div>
+    <div class="legal"><span>© 2026 SAIR Consultores E.I.R.L. · Perú</span><span>Sitio por <a href="https://16ballcreations.com" rel="noopener">16 Ball Creations</a></span></div>
+  </div>
+</footer>
+
+<script src="assets/js/sitio.js?v=1.2" defer is:inline></script>
+</body>
+</html>

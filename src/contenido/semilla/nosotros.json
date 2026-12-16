@@ -1,0 +1,75 @@
+{
+  "portada": {
+    "rotulo": "Nosotros",
+    "titulo": "Nacimos en una servilleta.",
+    "entrada": "Cuatro amigos educadores, un sueño compartido y una migración que nos obligó a reinventarnos. Esta es la historia de SAIR Consultores."
+  },
+  "nuestraHistoria": {
+    "rotulo": "Nuestra historia",
+    "titulo": "Los sueños también cruzan fronteras.",
+    "texto1": "En 2017, en Venezuela, cuatro amigos y profesionales de la educación compartían una misma inquietud: crear algo propio para poner su experiencia al servicio de la transformación educativa. Saúl tomó una servilleta y jugó con las iniciales de sus nombres: Saúl, Aimara, Ivonne y Ruth. Así nació SAIR, que después adquirió su significado: Soluciones Académicas Innovadoras y Responsables.",
+    "texto2": "La situación de Venezuela los llevó a emigrar: Ruth a México, Aimara a Colombia, Saúl e Ivonne a Perú. El sueño permaneció. En 2018, Ivonne Harvey y Saúl Lugo constituyeron formalmente SAIR Consultores en Perú.",
+    "cita": "«SAIR nació de la amistad, del conocimiento compartido y de las ganas de hacer las cosas de manera diferente. La migración nos obligó a reinventarnos, pero también nos dio la oportunidad de demostrar que los sueños pueden cruzar fronteras.»",
+    "firma": "Ivonne Harvey y Saúl Lugo, cofundadores"
+  },
+  "elCamino": {
+    "rotulo": "El camino",
+    "titulo": "De una idea a una consultora.",
+    "dato1": "2017",
+    "subtitulo1": "La servilleta",
+    "texto1": "En Venezuela, cuatro educadores juegan con sus iniciales y nace SAIR.",
+    "dato2": "Después",
+    "subtitulo2": "La migración",
+    "texto2": "Ruth a México, Aimara a Colombia, Saúl e Ivonne a Perú. El sueño se queda.",
+    "dato3": "2018",
+    "subtitulo3": "SAIR Consultores",
+    "texto3": "Ivonne Harvey y Saúl Lugo constituyen la empresa en Perú.",
+    "dato4": "2024",
+    "subtitulo4": "EDUCULTEC",
+    "texto4": "Nace el podcast para conectar investigadores y compartir conocimiento.",
+    "dato5": "Hoy",
+    "subtitulo5": "Proyectos e investigación",
+    "texto5": "Proyectos educativos, soluciones tecnológicas, consultorías y la octava temporada de EDUCULTEC."
+  },
+  "mision": {
+    "rotulo": "Misión",
+    "titulo": "Diseñamos soluciones educativas, tecnológicas y de consultoría que ponen a las personas en el centro y transforman realidades.",
+    "rotulo2": "Visión",
+    "titulo2": "Ser el aliado de confianza de las instituciones de América Latina que quieren transformar cómo aprende su gente.",
+    "texto1": "**Lo que creemos:** la educación, el conocimiento y la innovación tienen sentido cuando generan oportunidades, ponen a las personas en el centro y contribuyen a transformar realidades."
+  },
+  "nuestrosValores": {
+    "rotulo": "Nuestros valores",
+    "titulo": "Nuestro nombre dice cómo trabajamos.",
+    "subtitulo1": "Soluciones",
+    "texto1": "Partimos de lo que su institución necesita resolver, no de una fórmula.",
+    "subtitulo2": "Académicas",
+    "texto2": "Somos educadores e investigadores: el rigor pedagógico guía cada decisión.",
+    "subtitulo3": "Innovadoras",
+    "texto3": "Usamos la tecnología actual, siempre al servicio de quienes aprenden.",
+    "subtitulo4": "Responsables",
+    "texto4": "Ponemos a las personas en el centro y cumplimos lo que prometemos."
+  },
+  "quienesSomos": {
+    "rotulo": "Quiénes somos",
+    "titulo": "Las personas detrás de SAIR.",
+    "subtitulo1": "Dra. Ivonne Harvey",
+    "texto1": "Cofundadora y gerente general",
+    "texto2": "Doctora en Educación por la Universidad de Sevilla. Co-conduce EDUCULTEC.",
+    "subtitulo2": "Saúl Lugo",
+    "texto3": "Cofundador",
+    "texto4": "Dirige EDUCULTEC. Fue quien escribió las iniciales en la servilleta.",
+    "subtitulo3": "Dra. Ruth Díaz Bello",
+    "texto5": "Co-conductora de EDUCULTEC",
+    "texto6": "Una de las cuatro iniciales de SAIR. Conduce el podcast junto a Ivonne."
+  },
+  "construimosAlgoJuntos": {
+    "titulo": "¿Construimos algo juntos?",
+    "texto1": "Cuéntenos qué quiere transformar en su institución.",
+    "boton1": "Conversemos"
+  },
+  "seo": {
+    "titulo": "Nosotros · SAIR Consultores",
+    "descripcion": "La historia, la misión y la visión de SAIR Consultores, y quiénes están detrás."
+  }
+}

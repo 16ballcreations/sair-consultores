@@ -1,0 +1,51 @@
+{
+  "portada": {
+    "rotulo": "Formación docente",
+    "titulo": "Formamos a quienes forman.",
+    "entrada": "Talleres y programas prácticos para que docentes, tutores y facilitadores enseñen mejor en entornos virtuales y usen la tecnología con criterio pedagógico.",
+    "boton1": "Conversemos sobre formación docente"
+  },
+  "queIncluye": {
+    "rotulo": "Qué incluye",
+    "titulo": "Lo que hacemos con usted.",
+    "subtitulo1": "Talleres prácticos",
+    "texto1": "Sesiones donde se aprende haciendo: enseñar en línea, evaluar y diseñar actividades.",
+    "subtitulo2": "Programas por módulos",
+    "texto2": "Recorridos más largos para equipos que quieren formarse a fondo.",
+    "subtitulo3": "Tecnología con criterio",
+    "texto3": "Herramientas digitales e inteligencia artificial al servicio de la enseñanza, no al revés.",
+    "subtitulo4": "Acompañamiento posterior",
+    "texto4": "Seguimos cerca mientras el equipo aplica lo aprendido en sus cursos.",
+    "subtitulo5": "Para quién",
+    "item1": "Equipos docentes de universidades y colegios",
+    "item2": "Tutores y facilitadores de programas virtuales",
+    "item3": "Áreas de formación de empresas y organismos públicos",
+    "subtitulo6": "Lo que recibe",
+    "texto5": "Un equipo que enseña con más seguridad y recursos en entornos virtuales."
+  },
+  "comoLoTrabajamos": {
+    "rotulo": "Cómo lo trabajamos",
+    "titulo": "Acompañamos cada paso.",
+    "subtitulo1": "Escuchamos",
+    "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+    "subtitulo2": "Diseñamos",
+    "texto2": "Proponemos la solución y la acordamos con su equipo.",
+    "subtitulo3": "Implementamos",
+    "texto3": "Construimos, probamos con usted y ajustamos.",
+    "subtitulo4": "Acompañamos",
+    "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+  },
+  "otrosServicios": {
+    "rotulo": "Otros servicios",
+    "titulo": "Se combinan entre sí."
+  },
+  "hablamosDeFormacionDocen": {
+    "titulo": "¿Hablamos de formación docente?",
+    "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+    "boton1": "Conversemos"
+  },
+  "seo": {
+    "titulo": "Formación docente · SAIR Consultores",
+    "descripcion": "Formación docente: Talleres y programas para equipos docentes y corporativos. SAIR Consultores."
+  }
+}

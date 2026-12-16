@@ -1,0 +1,43 @@
+{
+  "portada": {
+    "rotulo": "Lo que hacemos",
+    "titulo": "¿Qué necesita su institución?",
+    "entrada": "Acompañamos a universidades, empresas, organismos públicos y organizaciones sociales desde la idea hasta que su gente aprende. Seis servicios que se combinan según lo que su institución necesita."
+  },
+  "seccion": {
+    "subtitulo1": "Cursos virtuales",
+    "texto1": "Diseño y desarrollo de cursos y programas en línea.",
+    "subtitulo2": "Diseño instruccional",
+    "texto2": "Experiencias de aprendizaje que combinan pedagogía y tecnología.",
+    "subtitulo3": "Plataformas de aprendizaje",
+    "texto3": "Implementación de aulas virtuales y recursos educativos digitales.",
+    "subtitulo4": "Formación docente",
+    "texto4": "Talleres y programas para equipos docentes y corporativos.",
+    "subtitulo5": "Consultoría",
+    "texto5": "Innovación educativa y transformación digital, con acompañamiento cercano.",
+    "subtitulo6": "Investigación",
+    "texto6": "Acompañamiento en procesos de investigación y producción académica."
+  },
+  "comoTrabajamos": {
+    "rotulo": "Cómo trabajamos",
+    "titulo": "Acompañamos cada paso.",
+    "texto1": "El mismo método en todos los servicios: nada se produce sin acordarlo antes con su equipo.",
+    "subtitulo1": "Escuchamos",
+    "texto2": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+    "subtitulo2": "Diseñamos",
+    "texto3": "Proponemos la solución y la acordamos con su equipo.",
+    "subtitulo3": "Implementamos",
+    "texto4": "Construimos, probamos con usted y ajustamos.",
+    "subtitulo4": "Acompañamos",
+    "texto5": "Formamos a su equipo y seguimos cerca mientras crece."
+  },
+  "noSabePorCualEmpezar": {
+    "titulo": "¿No sabe por cuál empezar?",
+    "texto1": "Cuéntenos qué quiere transformar y le proponemos la combinación que mejor responde.",
+    "boton1": "Conversemos"
+  },
+  "seo": {
+    "titulo": "Servicios · SAIR Consultores",
+    "descripcion": "Los servicios de SAIR Consultores: cursos virtuales, diseño instruccional, plataformas de aprendizaje, formación docente, consultoría e investigación."
+  }
+}

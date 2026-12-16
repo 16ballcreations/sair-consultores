@@ -1,0 +1,51 @@
+{
+  "portada": {
+    "rotulo": "Diseño instruccional",
+    "titulo": "Primero cómo se aprende; después, con qué herramienta.",
+    "entrada": "Ordenamos sus contenidos en una experiencia de aprendizaje con objetivos claros, actividades que hacen pensar y evaluaciones que miden lo que importa.",
+    "boton1": "Conversemos sobre diseño instruccional"
+  },
+  "queIncluye": {
+    "rotulo": "Qué incluye",
+    "titulo": "Lo que hacemos con usted.",
+    "subtitulo1": "Objetivos de aprendizaje",
+    "texto1": "Qué debe poder hacer cada persona al terminar, escrito de forma que se pueda evaluar.",
+    "subtitulo2": "Secuencia de actividades",
+    "texto2": "El recorrido del curso: qué se lee, qué se practica y qué se conversa en cada momento.",
+    "subtitulo3": "Recursos breves",
+    "texto3": "Piezas cortas y enfocadas, pensadas para que la gente las use y vuelva a ellas.",
+    "subtitulo4": "Evaluación alineada",
+    "texto4": "Actividades y criterios que miden lo que el curso promete enseñar.",
+    "subtitulo5": "Para quién",
+    "item1": "Equipos que ya tienen contenido y necesitan ordenarlo",
+    "item2": "Docentes que pasan de la clase presencial a la virtual",
+    "item3": "Áreas de formación que quieren mejorar cursos que ya existen",
+    "subtitulo6": "Lo que recibe",
+    "texto5": "Un diseño documentado que su equipo puede producir, o que producimos con ustedes."
+  },
+  "comoLoTrabajamos": {
+    "rotulo": "Cómo lo trabajamos",
+    "titulo": "Acompañamos cada paso.",
+    "subtitulo1": "Escuchamos",
+    "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+    "subtitulo2": "Diseñamos",
+    "texto2": "Proponemos la solución y la acordamos con su equipo.",
+    "subtitulo3": "Implementamos",
+    "texto3": "Construimos, probamos con usted y ajustamos.",
+    "subtitulo4": "Acompañamos",
+    "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+  },
+  "otrosServicios": {
+    "rotulo": "Otros servicios",
+    "titulo": "Se combinan entre sí."
+  },
+  "hablamosDeDisenoInstrucc": {
+    "titulo": "¿Hablamos de diseño instruccional?",
+    "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+    "boton1": "Conversemos"
+  },
+  "seo": {
+    "titulo": "Diseño instruccional · SAIR Consultores",
+    "descripcion": "Diseño instruccional: Experiencias de aprendizaje que combinan pedagogía y tecnología. SAIR Consultores."
+  }
+}

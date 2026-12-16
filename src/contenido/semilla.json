@@ -1,0 +1,1456 @@
+{
+  "educultec": {
+    "portada": {
+      "rotulo": "El podcast de SAIR Consultores",
+      "titulo": "EDUCULTEC · Investigar con sentido",
+      "entrada": "Un espacio de conversación sobre la investigación como experiencia viva de descubrimiento y transformación, no como trámite académico. Cada jueves, con investigadores de América Latina y España.",
+      "boton1": "Ver en YouTube",
+      "boton2": "Todos los episodios →"
+    },
+    "deQueVa": {
+      "rotulo": "De qué va",
+      "titulo": "Ir más allá de las publicaciones.",
+      "texto1": "En cada episodio conversamos con un investigador o una investigadora para conocer a la persona detrás de su obra: las preguntas que la movieron, las decisiones metodológicas que tomó y cómo su mirada epistemológica cambió lo que investiga.",
+      "texto2": "Las tres primeras temporadas fueron una «Discusión epistemológica desde los investigadores». Desde la cuarta, el lema es «Investigar con sentido: el rol de la epistemología».",
+      "etiqueta1": "Producción",
+      "valor1": "SAIR Consultores",
+      "etiqueta2": "Conducción",
+      "valor2": "Dra. Ivonne Harvey y Dra. Ruth Díaz Bello",
+      "etiqueta3": "Dirección",
+      "valor3": "Saúl Lugo",
+      "etiqueta4": "En vivo",
+      "valor4": "Jueves, 9:00 a. m. (Perú), por YouTube y LinkedIn",
+      "detalle1": "temporadas",
+      "detalle2": "episodios",
+      "dato1": "2024",
+      "detalle3": "primera temporada",
+      "dato2": "Jueves",
+      "detalle4": "episodio nuevo, en vivo"
+    },
+    "elEpisodioMasReciente": {
+      "rotulo": "El episodio más reciente"
+    },
+    "todosLosEpisodios": {
+      "rotulo": "Todos los episodios",
+      "titulo": "Temporada por temporada."
+    },
+    "juntoA": {
+      "rotulo": "Junto a",
+      "titulo": "Aliados del podcast.",
+      "dato1": "CICSTEP",
+      "detalle1": "Transmitió también la primera temporada",
+      "dato2": "Le Sphinx",
+      "detalle2": "Programa especial sobre IA, 2026"
+    },
+    "quiereProponerUnInvitado": {
+      "titulo": "¿Quiere proponer un invitado o un tema?",
+      "texto1": "Escríbanos: EDUCULTEC se construye con su comunidad de investigadores.",
+      "boton1": "Conversemos"
+    },
+    "seo": {
+      "titulo": "EDUCULTEC · el podcast de SAIR Consultores",
+      "descripcion": "EDUCULTEC, el podcast de SAIR Consultores: conversaciones con investigadores de América Latina y España sobre el rol de la epistemología."
+    },
+    "temporadas": {
+      "items": [
+        {
+          "id": "tm_0001",
+          "numero": "1",
+          "lema": "Discusión epistemológica desde los investigadores",
+          "lista": {
+            "tipo": "url",
+            "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5Jbdiwc2_fCxIlpXUZCOMsT"
+          },
+          "nota": ""
+        },
+        {
+          "id": "tm_0002",
+          "numero": "2",
+          "lema": "Discusión epistemológica desde los investigadores",
+          "lista": {
+            "tipo": "url",
+            "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5JjgtHJfbdbD0VdxTxweDFO"
+          },
+          "nota": ""
+        },
+        {
+          "id": "tm_0003",
+          "numero": "3",
+          "lema": "Discusión epistemológica desde los investigadores",
+          "lista": {
+            "tipo": "url",
+            "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5IGwR92QdqDAjIgsQ6oj_5C"
+          },
+          "nota": ""
+        },
+        {
+          "id": "tm_0004",
+          "numero": "4",
+          "lema": "Investigar con sentido: el rol de la epistemología",
+          "lista": {
+            "tipo": "url",
+            "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5KOLefU1k6BhJ_r20C5J1cJ"
+          },
+          "nota": ""
+        },
+        {
+          "id": "tm_0005",
+          "numero": "5",
+          "lema": "Investigar con sentido: el rol de la epistemología",
+          "lista": {
+            "tipo": "url",
+            "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5JLf5YfbCdlfzhPU0wAR8N5"
+          },
+          "nota": "El episodio 3 fue un programa especial con el Dr. Giuseppe Giannetto."
+        },
+        {
+          "id": "tm_0006",
+          "numero": "6",
+          "lema": "Investigar con sentido: el rol de la epistemología",
+          "lista": {
+            "tipo": "url",
+            "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5IYsV5vT2ZKKjGTBXc-sWpc"
+          },
+          "nota": "Cierra con dos programas especiales sobre inteligencia artificial."
+        },
+        {
+          "id": "tm_0007",
+          "numero": "7",
+          "lema": "Investigar con sentido: el rol de la epistemología",
+          "lista": {
+            "tipo": "url",
+            "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5JT1CiaBmGjWEeC24ISwxqb"
+          },
+          "nota": ""
+        },
+        {
+          "id": "tm_0008",
+          "numero": "8",
+          "lema": "Investigar con sentido: el rol de la epistemología",
+          "lista": {
+            "tipo": "url",
+            "valor": "https://www.youtube.com/@sairconsultores/streams"
+          },
+          "nota": "Temporada en curso: episodio nuevo cada jueves."
+        }
+      ]
+    },
+    "episodios": {
+      "items": [
+        {
+          "id": "ep_0001",
+          "temporada": "1",
+          "numero": "1",
+          "fecha": "2024-05-09",
+          "invitado": "Dr. Ramón Uzcátegui",
+          "titulo": "",
+          "especial": "",
+          "video": "zfkBSY2ZKWQ"
+        },
+        {
+          "id": "ep_0002",
+          "temporada": "1",
+          "numero": "2",
+          "fecha": "2024-05-16",
+          "invitado": "Dra. Mercedes Reguant",
+          "titulo": "",
+          "especial": "",
+          "video": "Hhi9Jxf1Dds"
+        },
+        {
+          "id": "ep_0003",
+          "temporada": "1",
+          "numero": "3",
+          "fecha": "2024-05-23",
+          "invitado": "Mag. María D'Aubeterre",
+          "titulo": "",
+          "especial": "",
+          "video": "vLmBqmVzafg"
+        },
+        {
+          "id": "ep_0004",
+          "temporada": "1",
+          "numero": "4",
+          "fecha": "2024-06-06",
+          "invitado": "Lic. Gabriel Dumont",
+          "titulo": "",
+          "especial": "",
+          "video": "DVTu4FiuV9g"
+        },
+        {
+          "id": "ep_0005",
+          "temporada": "1",
+          "numero": "5",
+          "fecha": "2024-06-13",
+          "invitado": "Dr. Julio Cabero",
+          "titulo": "",
+          "especial": "",
+          "video": "42Zmzus8_Bs"
+        },
+        {
+          "id": "ep_0006",
+          "temporada": "1",
+          "numero": "6",
+          "fecha": "2024-06-20",
+          "invitado": "Dr. Fidias Arias-Odón",
+          "titulo": "",
+          "especial": "",
+          "video": "H4UKLVn8eu4"
+        },
+        {
+          "id": "ep_0007",
+          "temporada": "1",
+          "numero": "7",
+          "fecha": "2024-06-27",
+          "invitado": "Dr. Pablo Ríos Cabrera",
+          "titulo": "",
+          "especial": "",
+          "video": "5wd9GjXlVgM"
+        },
+        {
+          "id": "ep_0008",
+          "temporada": "1",
+          "numero": "8",
+          "fecha": "2024-07-04",
+          "invitado": "Dra. Marlene Fermín",
+          "titulo": "",
+          "especial": "",
+          "video": "r81ef0nf6wg"
+        },
+        {
+          "id": "ep_0009",
+          "temporada": "1",
+          "numero": "9",
+          "fecha": "2024-07-11",
+          "invitado": "Dr. Carlos Manterola",
+          "titulo": "",
+          "especial": "",
+          "video": "g5HzKzQ0NLc"
+        },
+        {
+          "id": "ep_0010",
+          "temporada": "1",
+          "numero": "10",
+          "fecha": "2024-07-18",
+          "invitado": "Dr. Tulio Ramírez",
+          "titulo": "",
+          "especial": "",
+          "video": "4nzvHMc0RBw"
+        },
+        {
+          "id": "ep_0011",
+          "temporada": "2",
+          "numero": "1",
+          "fecha": "2024-09-12",
+          "invitado": "Dr. Ramón Uzcátegui",
+          "titulo": "",
+          "especial": "",
+          "video": "GGDbwQLLt2w"
+        },
+        {
+          "id": "ep_0012",
+          "temporada": "2",
+          "numero": "2",
+          "fecha": "2024-09-19",
+          "invitado": "Mag. Wendy Guzmán",
+          "titulo": "",
+          "especial": "",
+          "video": "dM7zpCeM_bU"
+        },
+        {
+          "id": "ep_0013",
+          "temporada": "2",
+          "numero": "3",
+          "fecha": "2024-09-26",
+          "invitado": "Dra. Abigail Villagrán",
+          "titulo": "",
+          "especial": "",
+          "video": "WhzZOvT7XHk"
+        },
+        {
+          "id": "ep_0014",
+          "temporada": "2",
+          "numero": "4",
+          "fecha": "2024-10-10",
+          "invitado": "Dr. Tomás Páez",
+          "titulo": "",
+          "especial": "",
+          "video": "JE2OnmqFDe4"
+        },
+        {
+          "id": "ep_0015",
+          "temporada": "2",
+          "numero": "5",
+          "fecha": "2024-10-24",
+          "invitado": "Dr. Gustavo Hernández",
+          "titulo": "",
+          "especial": "",
+          "video": "F8XzSI8Obks"
+        },
+        {
+          "id": "ep_0016",
+          "temporada": "2",
+          "numero": "6",
+          "fecha": "2024-10-31",
+          "invitado": "Mag. Sandra Sequera",
+          "titulo": "",
+          "especial": "",
+          "video": "LmP8NwKXpHg"
+        },
+        {
+          "id": "ep_0017",
+          "temporada": "2",
+          "numero": "7",
+          "fecha": "2024-11-07",
+          "invitado": "Dr. Erick Landero-Olvera",
+          "titulo": "",
+          "especial": "",
+          "video": "A1sJFZaaG9E"
+        },
+        {
+          "id": "ep_0018",
+          "temporada": "2",
+          "numero": "8",
+          "fecha": "2024-11-14",
+          "invitado": "Dra. María Janeth Ríos",
+          "titulo": "",
+          "especial": "",
+          "video": "n1ooqMKlWT0"
+        },
+        {
+          "id": "ep_0019",
+          "temporada": "2",
+          "numero": "9",
+          "fecha": "2024-11-21",
+          "invitado": "Dr. Audy Salcedo",
+          "titulo": "",
+          "especial": "",
+          "video": "XNOsFRSk4v4"
+        },
+        {
+          "id": "ep_0020",
+          "temporada": "2",
+          "numero": "10",
+          "fecha": "2024-11-28",
+          "invitado": "Dr. José Miguel Cortáza",
+          "titulo": "",
+          "especial": "",
+          "video": "rSvJGJrYIcI"
+        },
+        {
+          "id": "ep_0021",
+          "temporada": "3",
+          "numero": "1",
+          "fecha": "2025-01-30",
+          "invitado": "Dr. Luis Bravo Jauregui",
+          "titulo": "",
+          "especial": "",
+          "video": "UEwFiK-tvwQ"
+        },
+        {
+          "id": "ep_0022",
+          "temporada": "3",
+          "numero": "2",
+          "fecha": "2025-02-06",
+          "invitado": "Mag. Pedro Ramírez",
+          "titulo": "",
+          "especial": "",
+          "video": "192h9HTHiDw"
+        },
+        {
+          "id": "ep_0023",
+          "temporada": "3",
+          "numero": "3",
+          "fecha": "2025-02-13",
+          "invitado": "Dra. Mercedes Torrado",
+          "titulo": "",
+          "especial": "",
+          "video": "I_SmTCoM6ws"
+        },
+        {
+          "id": "ep_0024",
+          "temporada": "3",
+          "numero": "4",
+          "fecha": "2025-02-20",
+          "invitado": "Dr. Tomás Straka",
+          "titulo": "",
+          "especial": "",
+          "video": "acEC9I26ggs"
+        },
+        {
+          "id": "ep_0025",
+          "temporada": "3",
+          "numero": "5",
+          "fecha": "2025-02-27",
+          "invitado": "Dra. Elvia Garduño",
+          "titulo": "",
+          "especial": "",
+          "video": "1g0u_6tzMrI"
+        },
+        {
+          "id": "ep_0026",
+          "temporada": "3",
+          "numero": "6",
+          "fecha": "2025-03-06",
+          "invitado": "Dr. Anthony Millán",
+          "titulo": "",
+          "especial": "",
+          "video": "XTxV2PcqcUA"
+        },
+        {
+          "id": "ep_0027",
+          "temporada": "3",
+          "numero": "7",
+          "fecha": "2025-03-13",
+          "invitado": "Mag. Moraima Guanipa",
+          "titulo": "",
+          "especial": "",
+          "video": "946xfvR5yfI"
+        },
+        {
+          "id": "ep_0028",
+          "temporada": "3",
+          "numero": "8",
+          "fecha": "2025-03-20",
+          "invitado": "Dra. Karla Martínez",
+          "titulo": "",
+          "especial": "",
+          "video": "PnRUdefx-AU"
+        },
+        {
+          "id": "ep_0029",
+          "temporada": "3",
+          "numero": "9",
+          "fecha": "2025-03-27",
+          "invitado": "Dr. Gustavo Mizraim",
+          "titulo": "",
+          "especial": "",
+          "video": "NH_7jzBtN9s"
+        },
+        {
+          "id": "ep_0030",
+          "temporada": "3",
+          "numero": "10",
+          "fecha": "2025-04-03",
+          "invitado": "Dr. Giuseppe Giannetto",
+          "titulo": "",
+          "especial": "",
+          "video": "9NnA8m1QHaA"
+        },
+        {
+          "id": "ep_0031",
+          "temporada": "4",
+          "numero": "1",
+          "fecha": "2025-05-08",
+          "invitado": "Dr. Benjamín Scharifker",
+          "titulo": "",
+          "especial": "",
+          "video": "f0AidLgFRgs"
+        },
+        {
+          "id": "ep_0032",
+          "temporada": "4",
+          "numero": "2",
+          "fecha": "2025-05-15",
+          "invitado": "Dr. Pedro Certad",
+          "titulo": "",
+          "especial": "",
+          "video": "qU2xPKaP0ns"
+        },
+        {
+          "id": "ep_0033",
+          "temporada": "4",
+          "numero": "3",
+          "fecha": "2025-05-22",
+          "invitado": "Dra. Paola Ochoa",
+          "titulo": "",
+          "especial": "",
+          "video": "58aX2wxTlzg"
+        },
+        {
+          "id": "ep_0034",
+          "temporada": "4",
+          "numero": "4",
+          "fecha": "2025-05-29",
+          "invitado": "Dr. Rafael Martínez",
+          "titulo": "",
+          "especial": "",
+          "video": "PoT8NziYqSo"
+        },
+        {
+          "id": "ep_0035",
+          "temporada": "4",
+          "numero": "5",
+          "fecha": "2025-06-05",
+          "invitado": "Dra. Idalia Cornieles",
+          "titulo": "",
+          "especial": "",
+          "video": "UZ4Q7SoHnQM"
+        },
+        {
+          "id": "ep_0036",
+          "temporada": "4",
+          "numero": "6",
+          "fecha": "2025-06-12",
+          "invitado": "Dr. Eduardo Barrios-Pérez",
+          "titulo": "",
+          "especial": "",
+          "video": "nfGU0w3_uzc"
+        },
+        {
+          "id": "ep_0037",
+          "temporada": "4",
+          "numero": "7",
+          "fecha": "2025-06-19",
+          "invitado": "Dr. Gerardo Lugo",
+          "titulo": "",
+          "especial": "",
+          "video": "2xuFARZc8Do"
+        },
+        {
+          "id": "ep_0038",
+          "temporada": "4",
+          "numero": "8",
+          "fecha": "2025-06-26",
+          "invitado": "Dr. Ricardo Azuaga",
+          "titulo": "",
+          "especial": "",
+          "video": "_vhc-tcgnVI"
+        },
+        {
+          "id": "ep_0039",
+          "temporada": "4",
+          "numero": "9",
+          "fecha": "2025-07-03",
+          "invitado": "Dr. Mariano Herrera",
+          "titulo": "",
+          "especial": "",
+          "video": "VE3IdxK2ThE"
+        },
+        {
+          "id": "ep_0040",
+          "temporada": "4",
+          "numero": "10",
+          "fecha": "2025-07-10",
+          "invitado": "Dr. Francesc Martínez-Olmo",
+          "titulo": "",
+          "especial": "",
+          "video": "u0_SdC6nJRg"
+        },
+        {
+          "id": "ep_0041",
+          "temporada": "5",
+          "numero": "1",
+          "fecha": "2025-09-18",
+          "invitado": "Dr. Diego Barragán",
+          "titulo": "",
+          "especial": "",
+          "video": "0HHc_g6_bVQ"
+        },
+        {
+          "id": "ep_0042",
+          "temporada": "5",
+          "numero": "2",
+          "fecha": "2025-09-25",
+          "invitado": "Dra. Nacarid Rodríguez",
+          "titulo": "",
+          "especial": "",
+          "video": "aCZxkcVT5MM"
+        },
+        {
+          "id": "ep_0043",
+          "temporada": "5",
+          "numero": "3",
+          "fecha": "2025-10-02",
+          "invitado": "Dr. Giuseppe Giannetto",
+          "titulo": "Cuando la investigación vence a la sombra",
+          "especial": "sí",
+          "video": "R818y_9y07w"
+        },
+        {
+          "id": "ep_0044",
+          "temporada": "5",
+          "numero": "4",
+          "fecha": "2025-10-09",
+          "invitado": "Dr. Rodolfo Iuliano",
+          "titulo": "",
+          "especial": "",
+          "video": "4rr8J6outXY"
+        },
+        {
+          "id": "ep_0045",
+          "temporada": "5",
+          "numero": "5",
+          "fecha": "2025-10-23",
+          "invitado": "Dr. Pedro Mayorga",
+          "titulo": "",
+          "especial": "",
+          "video": "vSLQeqtr9n8"
+        },
+        {
+          "id": "ep_0046",
+          "temporada": "5",
+          "numero": "6",
+          "fecha": "2025-10-30",
+          "invitado": "Dr. Rodrigo Matos",
+          "titulo": "",
+          "especial": "",
+          "video": "ipCDRlPjmm0"
+        },
+        {
+          "id": "ep_0047",
+          "temporada": "5",
+          "numero": "7",
+          "fecha": "2025-11-06",
+          "invitado": "Dr. Genaro Aguirre",
+          "titulo": "",
+          "especial": "",
+          "video": "2ZzRrg_r9To"
+        },
+        {
+          "id": "ep_0048",
+          "temporada": "5",
+          "numero": "8",
+          "fecha": "2025-11-13",
+          "invitado": "Dra. Aurora Lacueva",
+          "titulo": "",
+          "especial": "",
+          "video": "DSsPJen59_M"
+        },
+        {
+          "id": "ep_0049",
+          "temporada": "5",
+          "numero": "9",
+          "fecha": "2025-11-20",
+          "invitado": "Dr. Vladimiro Mujica",
+          "titulo": "",
+          "especial": "",
+          "video": "yApK1PSk0TM"
+        },
+        {
+          "id": "ep_0050",
+          "temporada": "5",
+          "numero": "10",
+          "fecha": "2025-11-27",
+          "invitado": "Mag. Zuleika Cevallos",
+          "titulo": "",
+          "especial": "",
+          "video": "rcCRJnsfPUM"
+        },
+        {
+          "id": "ep_0051",
+          "temporada": "6",
+          "numero": "1",
+          "fecha": "2026-01-22",
+          "invitado": "Mag. Ángel Alvarado",
+          "titulo": "",
+          "especial": "",
+          "video": "gfYdmmVZJDo"
+        },
+        {
+          "id": "ep_0052",
+          "temporada": "6",
+          "numero": "2",
+          "fecha": "2026-01-29",
+          "invitado": "Dra. Áide Maldonado",
+          "titulo": "",
+          "especial": "",
+          "video": "vqRr_X9mOqU"
+        },
+        {
+          "id": "ep_0053",
+          "temporada": "6",
+          "numero": "3",
+          "fecha": "2026-02-05",
+          "invitado": "Dra. Sary Levy",
+          "titulo": "",
+          "especial": "",
+          "video": "GdeC_s3r8LI"
+        },
+        {
+          "id": "ep_0054",
+          "temporada": "6",
+          "numero": "4",
+          "fecha": "2026-02-12",
+          "invitado": "Dr. Rafael Cortés",
+          "titulo": "",
+          "especial": "",
+          "video": "kAaw0scEYBI"
+        },
+        {
+          "id": "ep_0055",
+          "temporada": "6",
+          "numero": "5",
+          "fecha": "2026-02-19",
+          "invitado": "Dr. Claudio Rama",
+          "titulo": "",
+          "especial": "",
+          "video": "dWSbwpTXawQ"
+        },
+        {
+          "id": "ep_0056",
+          "temporada": "6",
+          "numero": "6",
+          "fecha": "2026-02-26",
+          "invitado": "Mag. Rita Ameli",
+          "titulo": "",
+          "especial": "",
+          "video": "yluUftm434g"
+        },
+        {
+          "id": "ep_0057",
+          "temporada": "6",
+          "numero": "7",
+          "fecha": "2026-03-05",
+          "invitado": "Dra. Silvia Friedman",
+          "titulo": "",
+          "especial": "",
+          "video": "bTx2o3o0s4c"
+        },
+        {
+          "id": "ep_0058",
+          "temporada": "6",
+          "numero": "8",
+          "fecha": "2026-03-12",
+          "invitado": "Dra. Pilar Folgueiras",
+          "titulo": "",
+          "especial": "",
+          "video": "H6hKTIxIiSY"
+        },
+        {
+          "id": "ep_0059",
+          "temporada": "6",
+          "numero": "9",
+          "fecha": "2026-03-19",
+          "invitado": "",
+          "titulo": "La IA y el análisis de información",
+          "especial": "sí",
+          "video": "G6ulZhD6XQU"
+        },
+        {
+          "id": "ep_0060",
+          "temporada": "6",
+          "numero": "10",
+          "fecha": "2026-03-26",
+          "invitado": "",
+          "titulo": "La IA y la discusión científica",
+          "especial": "sí",
+          "video": "kLbcEumajI8"
+        },
+        {
+          "id": "ep_0061",
+          "temporada": "7",
+          "numero": "1",
+          "fecha": "2026-05-07",
+          "invitado": "Dr. Sebastián Rodríguez",
+          "titulo": "",
+          "especial": "",
+          "video": "DyNBz8UR8tQ"
+        },
+        {
+          "id": "ep_0062",
+          "temporada": "7",
+          "numero": "2",
+          "fecha": "2026-05-14",
+          "invitado": "Mag. Ana Ragel",
+          "titulo": "",
+          "especial": "",
+          "video": "upozFL8H9uM"
+        },
+        {
+          "id": "ep_0063",
+          "temporada": "7",
+          "numero": "3",
+          "fecha": "2026-05-21",
+          "invitado": "Dr. Jorge Miranda",
+          "titulo": "",
+          "especial": "",
+          "video": "QDTqV5RRXA8"
+        },
+        {
+          "id": "ep_0064",
+          "temporada": "7",
+          "numero": "4",
+          "fecha": "2026-05-28",
+          "invitado": "Dra. Nora Ovelar",
+          "titulo": "",
+          "especial": "",
+          "video": "ALxCMugmLRg"
+        },
+        {
+          "id": "ep_0065",
+          "temporada": "7",
+          "numero": "5",
+          "fecha": "2026-06-04",
+          "invitado": "Dr. Juan Llanes Odoñez",
+          "titulo": "",
+          "especial": "",
+          "video": "EdSA8CbKeFA"
+        },
+        {
+          "id": "ep_0066",
+          "temporada": "7",
+          "numero": "6",
+          "fecha": "2026-06-11",
+          "invitado": "Dr. Timoteo Tobar",
+          "titulo": "",
+          "especial": "",
+          "video": "hVhl5qWzeMA"
+        },
+        {
+          "id": "ep_0067",
+          "temporada": "7",
+          "numero": "7",
+          "fecha": "2026-06-18",
+          "invitado": "Dr. Luis Pedro Morera",
+          "titulo": "",
+          "especial": "",
+          "video": "afC_nKjrodk"
+        },
+        {
+          "id": "ep_0068",
+          "temporada": "7",
+          "numero": "8",
+          "fecha": "2026-07-02",
+          "invitado": "Dra. Núria Manzano",
+          "titulo": "",
+          "especial": "",
+          "video": "A_CcbsAx3aU"
+        },
+        {
+          "id": "ep_0069",
+          "temporada": "7",
+          "numero": "9",
+          "fecha": "2026-07-09",
+          "invitado": "Lic. Luis Carlos Díaz",
+          "titulo": "",
+          "especial": "",
+          "video": "qoImaaOU9SA"
+        },
+        {
+          "id": "ep_0070",
+          "temporada": "7",
+          "numero": "10",
+          "fecha": "2026-07-16",
+          "invitado": "Dra. Elizabeth Sosa",
+          "titulo": "",
+          "especial": "",
+          "video": "64HXJnzFmOQ"
+        },
+        {
+          "id": "ep_0071",
+          "temporada": "8",
+          "numero": "1",
+          "fecha": "2026-09-17",
+          "invitado": "Dra. Micaela Choquehuanca",
+          "titulo": "",
+          "especial": "",
+          "video": "WEL1Y1MmTXg"
+        },
+        {
+          "id": "ep_0072",
+          "temporada": "8",
+          "numero": "2",
+          "fecha": "2026-09-24",
+          "invitado": "Ing. José María de Viana",
+          "titulo": "",
+          "especial": "",
+          "video": "QraGh5hzjQc"
+        },
+        {
+          "id": "ep_0073",
+          "temporada": "8",
+          "numero": "3",
+          "fecha": "2026-10-01",
+          "invitado": "Dr. Carlos Calatrava",
+          "titulo": "",
+          "especial": "",
+          "video": "gsSxQ5MwcAA"
+        },
+        {
+          "id": "ep_0074",
+          "temporada": "8",
+          "numero": "4",
+          "fecha": "2026-10-08",
+          "invitado": "Dr. José Ismael Peña",
+          "titulo": "",
+          "especial": "",
+          "video": "pPGZghElCqU"
+        },
+        {
+          "id": "ep_0075",
+          "temporada": "8",
+          "numero": "5",
+          "fecha": "2026-10-15",
+          "invitado": "Dr. Eleazar Narváez",
+          "titulo": "",
+          "especial": "",
+          "video": "CGEu5ynPSlA"
+        },
+        {
+          "id": "ep_0076",
+          "temporada": "8",
+          "numero": "6",
+          "fecha": "2026-10-22",
+          "invitado": "Dr. Juan Domingo Farnós",
+          "titulo": "",
+          "especial": "",
+          "video": "a7yjcp3wMkk"
+        },
+        {
+          "id": "ep_0077",
+          "temporada": "8",
+          "numero": "7",
+          "fecha": "2026-10-29",
+          "invitado": "Dra. Inés Quintero",
+          "titulo": "",
+          "especial": "",
+          "video": "B6GPCjxW4HI"
+        },
+        {
+          "id": "ep_0078",
+          "temporada": "8",
+          "numero": "8",
+          "fecha": "2026-11-05",
+          "invitado": "Prof. Carlos Colina",
+          "titulo": "",
+          "especial": "",
+          "video": "IKSulYB_xcE"
+        }
+      ]
+    }
+  },
+  "inicio": {
+    "portada": {
+      "rotulo": "Soluciones Académicas Innovadoras y Responsables",
+      "titulo": "Educación que transforma realidades.",
+      "entrada": "Diseñamos soluciones en educación virtual, tecnología educativa y consultoría para instituciones que quieren transformar cómo forman a su gente.",
+      "boton1": "Conversemos",
+      "boton2": "Conozca lo que hacemos →",
+      "detalle1": "**Desde 2018** en Perú",
+      "detalle2": "**EDUCULTEC**: 8 temporadas",
+      "detalle3": "Más de **70 episodios** desde 2024",
+      "detalle4": "¿Cómo aprendemos mejor?",
+      "detalle5": "Aulas virtuales",
+      "detalle6": "Investigar con sentido",
+      "detalle7": "Formación docente"
+    },
+    "loQueHacemos": {
+      "rotulo": "Lo que hacemos",
+      "titulo": "¿Qué necesita su institución?",
+      "texto1": "Acompañamos a universidades, empresas, organismos públicos y organizaciones sociales desde la idea hasta que su gente aprende.",
+      "subtitulo1": "Cursos virtuales",
+      "texto2": "Diseño y desarrollo de cursos y programas en línea.",
+      "subtitulo2": "Diseño instruccional",
+      "texto3": "Experiencias de aprendizaje que combinan pedagogía y tecnología.",
+      "subtitulo3": "Plataformas de aprendizaje",
+      "texto4": "Implementación de aulas virtuales y recursos educativos digitales.",
+      "subtitulo4": "Formación docente",
+      "texto5": "Talleres y programas para equipos docentes y corporativos.",
+      "subtitulo5": "Consultoría",
+      "texto6": "Innovación educativa y transformación digital, con acompañamiento cercano.",
+      "subtitulo6": "Investigación",
+      "texto7": "Acompañamiento en procesos de investigación y producción académica."
+    },
+    "porQueSair": {
+      "rotulo": "Por qué SAIR",
+      "titulo": "Nuestro nombre dice cómo trabajamos.",
+      "subtitulo1": "Soluciones",
+      "texto1": "Partimos de lo que su institución necesita resolver, no de una fórmula.",
+      "subtitulo2": "Académicas",
+      "texto2": "Somos educadores e investigadores: el rigor pedagógico guía cada decisión.",
+      "subtitulo3": "Innovadoras",
+      "texto3": "Usamos la tecnología actual, siempre al servicio de quienes aprenden.",
+      "subtitulo4": "Responsables",
+      "texto4": "Ponemos a las personas en el centro y cumplimos lo que prometemos."
+    },
+    "nuestraHistoria": {
+      "rotulo": "Nuestra historia",
+      "titulo": "Nacimos en una servilleta.",
+      "texto1": "En 2017, en Venezuela, cuatro amigos y profesionales de la educación soñaban con crear algo propio para poner su experiencia al servicio de la transformación educativa. Saúl tomó una servilleta y jugó con las iniciales de sus nombres: Saúl, Aimara, Ivonne y Ruth. Así nació SAIR.",
+      "texto2": "La migración llevó a cada uno por un camino distinto, pero el sueño se quedó. En 2018, Ivonne Harvey y Saúl Lugo constituyeron SAIR Consultores en Perú. Hoy desarrollamos proyectos educativos, soluciones tecnológicas, experiencias de aprendizaje y consultorías para instituciones de distintos sectores.",
+      "boton1": "Conozca nuestra historia, misión y visión →",
+      "item1": "Venezuela",
+      "item2": "México",
+      "item3": "Colombia",
+      "item4": "Perú",
+      "cita": "«SAIR nació de la amistad, del conocimiento compartido y de las ganas de hacer las cosas de manera diferente. La migración nos obligó a reinventarnos, pero también nos dio la oportunidad de demostrar que los sueños pueden cruzar fronteras.»",
+      "firma": "Ivonne Harvey y Saúl Lugo, cofundadores"
+    },
+    "comoTrabajamos": {
+      "rotulo": "Cómo trabajamos",
+      "titulo": "Acompañamos cada paso.",
+      "subtitulo1": "Escuchamos",
+      "texto1": "Entendemos a su institución, a su gente y lo que necesitan aprender.",
+      "subtitulo2": "Diseñamos",
+      "texto2": "Proponemos la solución pedagógica y tecnológica que mejor responde.",
+      "subtitulo3": "Implementamos",
+      "texto3": "Construimos cursos, plataformas y recursos, y los probamos con usted.",
+      "subtitulo4": "Acompañamos",
+      "texto4": "Formamos a su equipo y seguimos cerca mientras el proyecto crece."
+    },
+    "elPodcastDeSairConsultor": {
+      "rotulo": "El podcast de SAIR Consultores",
+      "titulo": "EDUCULTEC · Investigar con sentido",
+      "texto1": "Un espacio de conversación sobre la investigación como experiencia viva de descubrimiento y transformación, con investigadores de América Latina y España. Conducen la Dra. Ivonne Harvey y la Dra. Ruth Díaz Bello.",
+      "boton1": "Ver en YouTube",
+      "boton2": "Todos los episodios",
+      "dato1": "8",
+      "detalle1": "temporadas",
+      "dato2": "+70",
+      "detalle2": "episodios",
+      "dato3": "2024",
+      "detalle3": "primera temporada",
+      "dato4": "Jueves",
+      "detalle4": "episodio nuevo, en vivo"
+    },
+    "hemosTrabajadoJuntoA": {
+      "rotulo": "Hemos trabajado junto a",
+      "titulo": "Aliados que comparten el camino.",
+      "dato1": "CICSTEP",
+      "detalle1": "Aliado de EDUCULTEC",
+      "dato2": "Le Sphinx",
+      "detalle2": "Programa especial sobre IA, 2026",
+      "dato3": "Fundación Foro Reflexión Perú",
+      "detalle3": "Eventos académicos"
+    },
+    "conversemos": {
+      "rotulo": "Conversemos",
+      "titulo": "Cuéntenos qué quiere transformar.",
+      "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso."
+    },
+    "seo": {
+      "titulo": "SAIR Consultores · Educación que transforma realidades",
+      "descripcion": "SAIR Consultores: educación virtual, tecnología y consultoría para instituciones que quieren transformar cómo forman a su gente. Desde 2018, en Perú."
+    }
+  },
+  "nosotros": {
+    "portada": {
+      "rotulo": "Nosotros",
+      "titulo": "Nacimos en una servilleta.",
+      "entrada": "Cuatro amigos educadores, un sueño compartido y una migración que nos obligó a reinventarnos. Esta es la historia de SAIR Consultores."
+    },
+    "nuestraHistoria": {
+      "rotulo": "Nuestra historia",
+      "titulo": "Los sueños también cruzan fronteras.",
+      "texto1": "En 2017, en Venezuela, cuatro amigos y profesionales de la educación compartían una misma inquietud: crear algo propio para poner su experiencia al servicio de la transformación educativa. Saúl tomó una servilleta y jugó con las iniciales de sus nombres: Saúl, Aimara, Ivonne y Ruth. Así nació SAIR, que después adquirió su significado: Soluciones Académicas Innovadoras y Responsables.",
+      "texto2": "La situación de Venezuela los llevó a emigrar: Ruth a México, Aimara a Colombia, Saúl e Ivonne a Perú. El sueño permaneció. En 2018, Ivonne Harvey y Saúl Lugo constituyeron formalmente SAIR Consultores en Perú.",
+      "cita": "«SAIR nació de la amistad, del conocimiento compartido y de las ganas de hacer las cosas de manera diferente. La migración nos obligó a reinventarnos, pero también nos dio la oportunidad de demostrar que los sueños pueden cruzar fronteras.»",
+      "firma": "Ivonne Harvey y Saúl Lugo, cofundadores"
+    },
+    "elCamino": {
+      "rotulo": "El camino",
+      "titulo": "De una idea a una consultora.",
+      "dato1": "2017",
+      "subtitulo1": "La servilleta",
+      "texto1": "En Venezuela, cuatro educadores juegan con sus iniciales y nace SAIR.",
+      "dato2": "Después",
+      "subtitulo2": "La migración",
+      "texto2": "Ruth a México, Aimara a Colombia, Saúl e Ivonne a Perú. El sueño se queda.",
+      "dato3": "2018",
+      "subtitulo3": "SAIR Consultores",
+      "texto3": "Ivonne Harvey y Saúl Lugo constituyen la empresa en Perú.",
+      "dato4": "2024",
+      "subtitulo4": "EDUCULTEC",
+      "texto4": "Nace el podcast para conectar investigadores y compartir conocimiento.",
+      "dato5": "Hoy",
+      "subtitulo5": "Proyectos e investigación",
+      "texto5": "Proyectos educativos, soluciones tecnológicas, consultorías y la octava temporada de EDUCULTEC."
+    },
+    "mision": {
+      "rotulo": "Misión",
+      "titulo": "Diseñamos soluciones educativas, tecnológicas y de consultoría que ponen a las personas en el centro y transforman realidades.",
+      "rotulo2": "Visión",
+      "titulo2": "Ser el aliado de confianza de las instituciones de América Latina que quieren transformar cómo aprende su gente.",
+      "texto1": "**Lo que creemos:** la educación, el conocimiento y la innovación tienen sentido cuando generan oportunidades, ponen a las personas en el centro y contribuyen a transformar realidades."
+    },
+    "nuestrosValores": {
+      "rotulo": "Nuestros valores",
+      "titulo": "Nuestro nombre dice cómo trabajamos.",
+      "subtitulo1": "Soluciones",
+      "texto1": "Partimos de lo que su institución necesita resolver, no de una fórmula.",
+      "subtitulo2": "Académicas",
+      "texto2": "Somos educadores e investigadores: el rigor pedagógico guía cada decisión.",
+      "subtitulo3": "Innovadoras",
+      "texto3": "Usamos la tecnología actual, siempre al servicio de quienes aprenden.",
+      "subtitulo4": "Responsables",
+      "texto4": "Ponemos a las personas en el centro y cumplimos lo que prometemos."
+    },
+    "quienesSomos": {
+      "rotulo": "Quiénes somos",
+      "titulo": "Las personas detrás de SAIR.",
+      "subtitulo1": "Dra. Ivonne Harvey",
+      "texto1": "Cofundadora y gerente general",
+      "texto2": "Doctora en Educación por la Universidad de Sevilla. Co-conduce EDUCULTEC.",
+      "subtitulo2": "Saúl Lugo",
+      "texto3": "Cofundador",
+      "texto4": "Dirige EDUCULTEC. Fue quien escribió las iniciales en la servilleta.",
+      "subtitulo3": "Dra. Ruth Díaz Bello",
+      "texto5": "Co-conductora de EDUCULTEC",
+      "texto6": "Una de las cuatro iniciales de SAIR. Conduce el podcast junto a Ivonne."
+    },
+    "construimosAlgoJuntos": {
+      "titulo": "¿Construimos algo juntos?",
+      "texto1": "Cuéntenos qué quiere transformar en su institución.",
+      "boton1": "Conversemos"
+    },
+    "seo": {
+      "titulo": "Nosotros · SAIR Consultores",
+      "descripcion": "La historia, la misión y la visión de SAIR Consultores, y quiénes están detrás."
+    }
+  },
+  "servicioConsultoria": {
+    "portada": {
+      "rotulo": "Consultoría",
+      "titulo": "Una hoja de ruta para transformar cómo forma su institución.",
+      "entrada": "Le ayudamos a decidir qué cambiar, en qué orden y cómo saber si funciona. Y nos quedamos cerca mientras se implementa.",
+      "boton1": "Conversemos sobre consultoría"
+    },
+    "queIncluye": {
+      "rotulo": "Qué incluye",
+      "titulo": "Lo que hacemos con usted.",
+      "subtitulo1": "Diagnóstico",
+      "texto1": "Cómo forma hoy su institución: procesos, plataformas, equipos y resultados.",
+      "subtitulo2": "Hoja de ruta",
+      "texto2": "Prioridades y etapas realistas, con lo que cada una necesita.",
+      "subtitulo3": "Acompañamiento",
+      "texto3": "Reuniones de seguimiento y apoyo al equipo durante la implementación.",
+      "subtitulo4": "Indicadores",
+      "texto4": "Qué medir para saber si el cambio está dando resultado.",
+      "subtitulo5": "Para quién",
+      "item1": "Instituciones que inician su transformación digital",
+      "item2": "Equipos directivos que necesitan una mirada externa",
+      "item3": "Proyectos de innovación educativa que quieren ordenarse",
+      "subtitulo6": "Lo que recibe",
+      "texto5": "Un plan claro, acordado con su equipo, y alguien que lo acompaña a cumplirlo."
+    },
+    "comoLoTrabajamos": {
+      "rotulo": "Cómo lo trabajamos",
+      "titulo": "Acompañamos cada paso.",
+      "subtitulo1": "Escuchamos",
+      "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+      "subtitulo2": "Diseñamos",
+      "texto2": "Proponemos la solución y la acordamos con su equipo.",
+      "subtitulo3": "Implementamos",
+      "texto3": "Construimos, probamos con usted y ajustamos.",
+      "subtitulo4": "Acompañamos",
+      "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+    },
+    "otrosServicios": {
+      "rotulo": "Otros servicios",
+      "titulo": "Se combinan entre sí."
+    },
+    "hablamosDeConsultoria": {
+      "titulo": "¿Hablamos de consultoría?",
+      "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+      "boton1": "Conversemos"
+    },
+    "seo": {
+      "titulo": "Consultoría · SAIR Consultores",
+      "descripcion": "Consultoría: Innovación educativa y transformación digital, con acompañamiento cercano. SAIR Consultores."
+    }
+  },
+  "servicioCursosVirtuales": {
+    "portada": {
+      "rotulo": "Cursos virtuales",
+      "titulo": "Lo que su institución sabe enseñar, convertido en un curso en línea.",
+      "entrada": "Diseñamos y producimos cursos y programas virtuales completos: desde la estructura hasta el último recurso, listos para abrir en su aula virtual.",
+      "boton1": "Conversemos sobre cursos virtuales"
+    },
+    "queIncluye": {
+      "rotulo": "Qué incluye",
+      "titulo": "Lo que hacemos con usted.",
+      "subtitulo1": "Diagnóstico",
+      "texto1": "Conocemos a quienes van a aprender, qué necesitan lograr y con qué tiempo cuentan.",
+      "subtitulo2": "Estructura del curso",
+      "texto2": "Módulos, objetivos y secuencia de actividades, aprobados con su equipo antes de producir.",
+      "subtitulo3": "Producción de recursos",
+      "texto3": "Videos breves, lecturas, actividades y evaluaciones con la identidad de su institución.",
+      "subtitulo4": "Montaje y prueba",
+      "texto4": "Cargamos el curso en su aula virtual y lo revisamos con usted antes de abrirlo.",
+      "subtitulo5": "Para quién",
+      "item1": "Universidades y escuelas de posgrado",
+      "item2": "Empresas con programas de formación interna",
+      "item3": "Organismos públicos y organizaciones sociales que capacitan a muchas personas",
+      "subtitulo6": "Lo que recibe",
+      "texto5": "Un curso listo para abrir, con materiales que su equipo puede actualizar después."
+    },
+    "comoLoTrabajamos": {
+      "rotulo": "Cómo lo trabajamos",
+      "titulo": "Acompañamos cada paso.",
+      "subtitulo1": "Escuchamos",
+      "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+      "subtitulo2": "Diseñamos",
+      "texto2": "Proponemos la solución y la acordamos con su equipo.",
+      "subtitulo3": "Implementamos",
+      "texto3": "Construimos, probamos con usted y ajustamos.",
+      "subtitulo4": "Acompañamos",
+      "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+    },
+    "otrosServicios": {
+      "rotulo": "Otros servicios",
+      "titulo": "Se combinan entre sí."
+    },
+    "hablamosDeCursosVirtuale": {
+      "titulo": "¿Hablamos de cursos virtuales?",
+      "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+      "boton1": "Conversemos"
+    },
+    "seo": {
+      "titulo": "Cursos virtuales · SAIR Consultores",
+      "descripcion": "Cursos virtuales: Diseño y desarrollo de cursos y programas en línea. SAIR Consultores."
+    }
+  },
+  "servicioDisenoInstruccional": {
+    "portada": {
+      "rotulo": "Diseño instruccional",
+      "titulo": "Primero cómo se aprende; después, con qué herramienta.",
+      "entrada": "Ordenamos sus contenidos en una experiencia de aprendizaje con objetivos claros, actividades que hacen pensar y evaluaciones que miden lo que importa.",
+      "boton1": "Conversemos sobre diseño instruccional"
+    },
+    "queIncluye": {
+      "rotulo": "Qué incluye",
+      "titulo": "Lo que hacemos con usted.",
+      "subtitulo1": "Objetivos de aprendizaje",
+      "texto1": "Qué debe poder hacer cada persona al terminar, escrito de forma que se pueda evaluar.",
+      "subtitulo2": "Secuencia de actividades",
+      "texto2": "El recorrido del curso: qué se lee, qué se practica y qué se conversa en cada momento.",
+      "subtitulo3": "Recursos breves",
+      "texto3": "Piezas cortas y enfocadas, pensadas para que la gente las use y vuelva a ellas.",
+      "subtitulo4": "Evaluación alineada",
+      "texto4": "Actividades y criterios que miden lo que el curso promete enseñar.",
+      "subtitulo5": "Para quién",
+      "item1": "Equipos que ya tienen contenido y necesitan ordenarlo",
+      "item2": "Docentes que pasan de la clase presencial a la virtual",
+      "item3": "Áreas de formación que quieren mejorar cursos que ya existen",
+      "subtitulo6": "Lo que recibe",
+      "texto5": "Un diseño documentado que su equipo puede producir, o que producimos con ustedes."
+    },
+    "comoLoTrabajamos": {
+      "rotulo": "Cómo lo trabajamos",
+      "titulo": "Acompañamos cada paso.",
+      "subtitulo1": "Escuchamos",
+      "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+      "subtitulo2": "Diseñamos",
+      "texto2": "Proponemos la solución y la acordamos con su equipo.",
+      "subtitulo3": "Implementamos",
+      "texto3": "Construimos, probamos con usted y ajustamos.",
+      "subtitulo4": "Acompañamos",
+      "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+    },
+    "otrosServicios": {
+      "rotulo": "Otros servicios",
+      "titulo": "Se combinan entre sí."
+    },
+    "hablamosDeDisenoInstrucc": {
+      "titulo": "¿Hablamos de diseño instruccional?",
+      "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+      "boton1": "Conversemos"
+    },
+    "seo": {
+      "titulo": "Diseño instruccional · SAIR Consultores",
+      "descripcion": "Diseño instruccional: Experiencias de aprendizaje que combinan pedagogía y tecnología. SAIR Consultores."
+    }
+  },
+  "servicioFormacionDocente": {
+    "portada": {
+      "rotulo": "Formación docente",
+      "titulo": "Formamos a quienes forman.",
+      "entrada": "Talleres y programas prácticos para que docentes, tutores y facilitadores enseñen mejor en entornos virtuales y usen la tecnología con criterio pedagógico.",
+      "boton1": "Conversemos sobre formación docente"
+    },
+    "queIncluye": {
+      "rotulo": "Qué incluye",
+      "titulo": "Lo que hacemos con usted.",
+      "subtitulo1": "Talleres prácticos",
+      "texto1": "Sesiones donde se aprende haciendo: enseñar en línea, evaluar y diseñar actividades.",
+      "subtitulo2": "Programas por módulos",
+      "texto2": "Recorridos más largos para equipos que quieren formarse a fondo.",
+      "subtitulo3": "Tecnología con criterio",
+      "texto3": "Herramientas digitales e inteligencia artificial al servicio de la enseñanza, no al revés.",
+      "subtitulo4": "Acompañamiento posterior",
+      "texto4": "Seguimos cerca mientras el equipo aplica lo aprendido en sus cursos.",
+      "subtitulo5": "Para quién",
+      "item1": "Equipos docentes de universidades y colegios",
+      "item2": "Tutores y facilitadores de programas virtuales",
+      "item3": "Áreas de formación de empresas y organismos públicos",
+      "subtitulo6": "Lo que recibe",
+      "texto5": "Un equipo que enseña con más seguridad y recursos en entornos virtuales."
+    },
+    "comoLoTrabajamos": {
+      "rotulo": "Cómo lo trabajamos",
+      "titulo": "Acompañamos cada paso.",
+      "subtitulo1": "Escuchamos",
+      "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+      "subtitulo2": "Diseñamos",
+      "texto2": "Proponemos la solución y la acordamos con su equipo.",
+      "subtitulo3": "Implementamos",
+      "texto3": "Construimos, probamos con usted y ajustamos.",
+      "subtitulo4": "Acompañamos",
+      "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+    },
+    "otrosServicios": {
+      "rotulo": "Otros servicios",
+      "titulo": "Se combinan entre sí."
+    },
+    "hablamosDeFormacionDocen": {
+      "titulo": "¿Hablamos de formación docente?",
+      "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+      "boton1": "Conversemos"
+    },
+    "seo": {
+      "titulo": "Formación docente · SAIR Consultores",
+      "descripcion": "Formación docente: Talleres y programas para equipos docentes y corporativos. SAIR Consultores."
+    }
+  },
+  "servicioInvestigacion": {
+    "portada": {
+      "rotulo": "Investigación",
+      "titulo": "Investigar con sentido, paso a paso.",
+      "entrada": "Acompañamos a investigadores, estudiantes de posgrado y equipos institucionales en las decisiones que hay detrás de cada investigación: desde la pregunta hasta la publicación.",
+      "boton1": "Conversemos sobre investigación"
+    },
+    "queIncluye": {
+      "rotulo": "Qué incluye",
+      "titulo": "Lo que hacemos con usted.",
+      "subtitulo1": "Asesoría metodológica",
+      "texto1": "Enfoques cuantitativos, cualitativos y mixtos, y la epistemología que los sostiene.",
+      "subtitulo2": "Acompañamiento de tesis y proyectos",
+      "texto2": "Sesiones de trabajo para avanzar con orden en cada etapa.",
+      "subtitulo3": "Talleres de investigación",
+      "texto3": "Para equipos docentes y grupos de investigación de su institución.",
+      "subtitulo4": "Producción académica",
+      "texto4": "Orientación para escribir, revisar y preparar artículos para publicar.",
+      "subtitulo5": "Para quién",
+      "item1": "Estudiantes de maestría y doctorado",
+      "item2": "Docentes e investigadores",
+      "item3": "Universidades que fortalecen sus grupos de investigación",
+      "subtitulo6": "Lo que recibe",
+      "texto5": "Una investigación mejor fundamentada y un investigador más seguro de sus decisiones."
+    },
+    "comoLoTrabajamos": {
+      "rotulo": "Cómo lo trabajamos",
+      "titulo": "Acompañamos cada paso.",
+      "subtitulo1": "Escuchamos",
+      "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+      "subtitulo2": "Diseñamos",
+      "texto2": "Proponemos la solución y la acordamos con su equipo.",
+      "subtitulo3": "Implementamos",
+      "texto3": "Construimos, probamos con usted y ajustamos.",
+      "subtitulo4": "Acompañamos",
+      "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+    },
+    "otrosServicios": {
+      "rotulo": "Otros servicios",
+      "titulo": "Se combinan entre sí."
+    },
+    "hablamosDeInvestigacion": {
+      "titulo": "¿Hablamos de investigación?",
+      "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+      "boton1": "Conversemos"
+    },
+    "seo": {
+      "titulo": "Investigación · SAIR Consultores",
+      "descripcion": "Investigación: Acompañamiento en procesos de investigación y producción académica. SAIR Consultores."
+    }
+  },
+  "servicioPlataformasDeAprendizaje": {
+    "portada": {
+      "rotulo": "Plataformas de aprendizaje",
+      "titulo": "Un aula virtual que su gente sabe usar.",
+      "entrada": "Un aula virtual es el lugar en línea donde su equipo encuentra el curso, las tareas y al tutor. La elegimos, la configuramos y formamos a quienes la van a administrar.",
+      "boton1": "Conversemos sobre plataformas de aprendizaje"
+    },
+    "queIncluye": {
+      "rotulo": "Qué incluye",
+      "titulo": "Lo que hacemos con usted.",
+      "subtitulo1": "Elección de la plataforma",
+      "texto1": "Comparamos opciones según lo que su institución necesita y puede sostener.",
+      "subtitulo2": "Configuración",
+      "texto2": "Estructura de las aulas, roles, inscripciones e identidad visual de su institución.",
+      "subtitulo3": "Carga de cursos y recursos",
+      "texto3": "Montamos los cursos y los recursos digitales, y los probamos antes de abrir.",
+      "subtitulo4": "Formación a administradores y tutores",
+      "texto4": "Para que su equipo pueda operar la plataforma sin depender de nosotros.",
+      "subtitulo5": "Para quién",
+      "item1": "Instituciones que todavía no tienen aula virtual",
+      "item2": "Instituciones que tienen una plataforma y no la aprovechan",
+      "item3": "Programas que crecen y necesitan ordenar sus cursos en línea",
+      "subtitulo6": "Lo que recibe",
+      "texto5": "Un aula virtual funcionando, con su equipo formado para administrarla."
+    },
+    "comoLoTrabajamos": {
+      "rotulo": "Cómo lo trabajamos",
+      "titulo": "Acompañamos cada paso.",
+      "subtitulo1": "Escuchamos",
+      "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+      "subtitulo2": "Diseñamos",
+      "texto2": "Proponemos la solución y la acordamos con su equipo.",
+      "subtitulo3": "Implementamos",
+      "texto3": "Construimos, probamos con usted y ajustamos.",
+      "subtitulo4": "Acompañamos",
+      "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+    },
+    "otrosServicios": {
+      "rotulo": "Otros servicios",
+      "titulo": "Se combinan entre sí."
+    },
+    "hablamosDePlataformasDeA": {
+      "titulo": "¿Hablamos de plataformas de aprendizaje?",
+      "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+      "boton1": "Conversemos"
+    },
+    "seo": {
+      "titulo": "Plataformas de aprendizaje · SAIR Consultores",
+      "descripcion": "Plataformas de aprendizaje: Implementación de aulas virtuales y recursos educativos digitales. SAIR Consultores."
+    }
+  },
+  "servicios": {
+    "portada": {
+      "rotulo": "Lo que hacemos",
+      "titulo": "¿Qué necesita su institución?",
+      "entrada": "Acompañamos a universidades, empresas, organismos públicos y organizaciones sociales desde la idea hasta que su gente aprende. Seis servicios que se combinan según lo que su institución necesita."
+    },
+    "seccion": {
+      "subtitulo1": "Cursos virtuales",
+      "texto1": "Diseño y desarrollo de cursos y programas en línea.",
+      "subtitulo2": "Diseño instruccional",
+      "texto2": "Experiencias de aprendizaje que combinan pedagogía y tecnología.",
+      "subtitulo3": "Plataformas de aprendizaje",
+      "texto3": "Implementación de aulas virtuales y recursos educativos digitales.",
+      "subtitulo4": "Formación docente",
+      "texto4": "Talleres y programas para equipos docentes y corporativos.",
+      "subtitulo5": "Consultoría",
+      "texto5": "Innovación educativa y transformación digital, con acompañamiento cercano.",
+      "subtitulo6": "Investigación",
+      "texto6": "Acompañamiento en procesos de investigación y producción académica."
+    },
+    "comoTrabajamos": {
+      "rotulo": "Cómo trabajamos",
+      "titulo": "Acompañamos cada paso.",
+      "texto1": "El mismo método en todos los servicios: nada se produce sin acordarlo antes con su equipo.",
+      "subtitulo1": "Escuchamos",
+      "texto2": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+      "subtitulo2": "Diseñamos",
+      "texto3": "Proponemos la solución y la acordamos con su equipo.",
+      "subtitulo3": "Implementamos",
+      "texto4": "Construimos, probamos con usted y ajustamos.",
+      "subtitulo4": "Acompañamos",
+      "texto5": "Formamos a su equipo y seguimos cerca mientras crece."
+    },
+    "noSabePorCualEmpezar": {
+      "titulo": "¿No sabe por cuál empezar?",
+      "texto1": "Cuéntenos qué quiere transformar y le proponemos la combinación que mejor responde.",
+      "boton1": "Conversemos"
+    },
+    "seo": {
+      "titulo": "Servicios · SAIR Consultores",
+      "descripcion": "Los servicios de SAIR Consultores: cursos virtuales, diseño instruccional, plataformas de aprendizaje, formación docente, consultoría e investigación."
+    }
+  },
+  "sitio": {
+    "pie": {
+      "texto1": "Soluciones en educación virtual, tecnología educativa y consultoría para instituciones que quieren transformar cómo forman a su gente."
+    }
+  }
+}

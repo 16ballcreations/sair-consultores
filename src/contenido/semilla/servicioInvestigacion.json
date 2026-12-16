@@ -1,0 +1,51 @@
+{
+  "portada": {
+    "rotulo": "Investigación",
+    "titulo": "Investigar con sentido, paso a paso.",
+    "entrada": "Acompañamos a investigadores, estudiantes de posgrado y equipos institucionales en las decisiones que hay detrás de cada investigación: desde la pregunta hasta la publicación.",
+    "boton1": "Conversemos sobre investigación"
+  },
+  "queIncluye": {
+    "rotulo": "Qué incluye",
+    "titulo": "Lo que hacemos con usted.",
+    "subtitulo1": "Asesoría metodológica",
+    "texto1": "Enfoques cuantitativos, cualitativos y mixtos, y la epistemología que los sostiene.",
+    "subtitulo2": "Acompañamiento de tesis y proyectos",
+    "texto2": "Sesiones de trabajo para avanzar con orden en cada etapa.",
+    "subtitulo3": "Talleres de investigación",
+    "texto3": "Para equipos docentes y grupos de investigación de su institución.",
+    "subtitulo4": "Producción académica",
+    "texto4": "Orientación para escribir, revisar y preparar artículos para publicar.",
+    "subtitulo5": "Para quién",
+    "item1": "Estudiantes de maestría y doctorado",
+    "item2": "Docentes e investigadores",
+    "item3": "Universidades que fortalecen sus grupos de investigación",
+    "subtitulo6": "Lo que recibe",
+    "texto5": "Una investigación mejor fundamentada y un investigador más seguro de sus decisiones."
+  },
+  "comoLoTrabajamos": {
+    "rotulo": "Cómo lo trabajamos",
+    "titulo": "Acompañamos cada paso.",
+    "subtitulo1": "Escuchamos",
+    "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+    "subtitulo2": "Diseñamos",
+    "texto2": "Proponemos la solución y la acordamos con su equipo.",
+    "subtitulo3": "Implementamos",
+    "texto3": "Construimos, probamos con usted y ajustamos.",
+    "subtitulo4": "Acompañamos",
+    "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+  },
+  "otrosServicios": {
+    "rotulo": "Otros servicios",
+    "titulo": "Se combinan entre sí."
+  },
+  "hablamosDeInvestigacion": {
+    "titulo": "¿Hablamos de investigación?",
+    "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+    "boton1": "Conversemos"
+  },
+  "seo": {
+    "titulo": "Investigación · SAIR Consultores",
+    "descripcion": "Investigación: Acompañamiento en procesos de investigación y producción académica. SAIR Consultores."
+  }
+}

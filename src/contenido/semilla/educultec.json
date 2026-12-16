@@ -1,0 +1,53 @@
+{
+  "portada": {
+    "rotulo": "El podcast de SAIR Consultores",
+    "titulo": "EDUCULTEC · Investigar con sentido",
+    "entrada": "Un espacio de conversación sobre la investigación como experiencia viva de descubrimiento y transformación, no como trámite académico. Cada jueves, con investigadores de América Latina y España.",
+    "boton1": "Ver en YouTube",
+    "boton2": "Todos los episodios →"
+  },
+  "deQueVa": {
+    "rotulo": "De qué va",
+    "titulo": "Ir más allá de las publicaciones.",
+    "texto1": "En cada episodio conversamos con un investigador o una investigadora para conocer a la persona detrás de su obra: las preguntas que la movieron, las decisiones metodológicas que tomó y cómo su mirada epistemológica cambió lo que investiga.",
+    "texto2": "Las tres primeras temporadas fueron una «Discusión epistemológica desde los investigadores». Desde la cuarta, el lema es «Investigar con sentido: el rol de la epistemología».",
+    "etiqueta1": "Producción",
+    "valor1": "SAIR Consultores",
+    "etiqueta2": "Conducción",
+    "valor2": "Dra. Ivonne Harvey y Dra. Ruth Díaz Bello",
+    "etiqueta3": "Dirección",
+    "valor3": "Saúl Lugo",
+    "etiqueta4": "En vivo",
+    "valor4": "Jueves, 9:00 a. m. (Perú), por YouTube y LinkedIn",
+    "detalle1": "temporadas",
+    "detalle2": "episodios",
+    "dato1": "2024",
+    "detalle3": "primera temporada",
+    "dato2": "Jueves",
+    "detalle4": "episodio nuevo, en vivo"
+  },
+  "elEpisodioMasReciente": {
+    "rotulo": "El episodio más reciente"
+  },
+  "todosLosEpisodios": {
+    "rotulo": "Todos los episodios",
+    "titulo": "Temporada por temporada."
+  },
+  "juntoA": {
+    "rotulo": "Junto a",
+    "titulo": "Aliados del podcast.",
+    "dato1": "CICSTEP",
+    "detalle1": "Transmitió también la primera temporada",
+    "dato2": "Le Sphinx",
+    "detalle2": "Programa especial sobre IA, 2026"
+  },
+  "quiereProponerUnInvitado": {
+    "titulo": "¿Quiere proponer un invitado o un tema?",
+    "texto1": "Escríbanos: EDUCULTEC se construye con su comunidad de investigadores.",
+    "boton1": "Conversemos"
+  },
+  "seo": {
+    "titulo": "EDUCULTEC · el podcast de SAIR Consultores",
+    "descripcion": "EDUCULTEC, el podcast de SAIR Consultores: conversaciones con investigadores de América Latina y España sobre el rol de la epistemología."
+  }
+}

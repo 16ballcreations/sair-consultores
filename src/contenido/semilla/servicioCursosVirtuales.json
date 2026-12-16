@@ -1,0 +1,51 @@
+{
+  "portada": {
+    "rotulo": "Cursos virtuales",
+    "titulo": "Lo que su institución sabe enseñar, convertido en un curso en línea.",
+    "entrada": "Diseñamos y producimos cursos y programas virtuales completos: desde la estructura hasta el último recurso, listos para abrir en su aula virtual.",
+    "boton1": "Conversemos sobre cursos virtuales"
+  },
+  "queIncluye": {
+    "rotulo": "Qué incluye",
+    "titulo": "Lo que hacemos con usted.",
+    "subtitulo1": "Diagnóstico",
+    "texto1": "Conocemos a quienes van a aprender, qué necesitan lograr y con qué tiempo cuentan.",
+    "subtitulo2": "Estructura del curso",
+    "texto2": "Módulos, objetivos y secuencia de actividades, aprobados con su equipo antes de producir.",
+    "subtitulo3": "Producción de recursos",
+    "texto3": "Videos breves, lecturas, actividades y evaluaciones con la identidad de su institución.",
+    "subtitulo4": "Montaje y prueba",
+    "texto4": "Cargamos el curso en su aula virtual y lo revisamos con usted antes de abrirlo.",
+    "subtitulo5": "Para quién",
+    "item1": "Universidades y escuelas de posgrado",
+    "item2": "Empresas con programas de formación interna",
+    "item3": "Organismos públicos y organizaciones sociales que capacitan a muchas personas",
+    "subtitulo6": "Lo que recibe",
+    "texto5": "Un curso listo para abrir, con materiales que su equipo puede actualizar después."
+  },
+  "comoLoTrabajamos": {
+    "rotulo": "Cómo lo trabajamos",
+    "titulo": "Acompañamos cada paso.",
+    "subtitulo1": "Escuchamos",
+    "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+    "subtitulo2": "Diseñamos",
+    "texto2": "Proponemos la solución y la acordamos con su equipo.",
+    "subtitulo3": "Implementamos",
+    "texto3": "Construimos, probamos con usted y ajustamos.",
+    "subtitulo4": "Acompañamos",
+    "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+  },
+  "otrosServicios": {
+    "rotulo": "Otros servicios",
+    "titulo": "Se combinan entre sí."
+  },
+  "hablamosDeCursosVirtuale": {
+    "titulo": "¿Hablamos de cursos virtuales?",
+    "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+    "boton1": "Conversemos"
+  },
+  "seo": {
+    "titulo": "Cursos virtuales · SAIR Consultores",
+    "descripcion": "Cursos virtuales: Diseño y desarrollo de cursos y programas en línea. SAIR Consultores."
+  }
+}

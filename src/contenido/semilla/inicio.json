@@ -1,0 +1,104 @@
+{
+  "portada": {
+    "rotulo": "Soluciones Académicas Innovadoras y Responsables",
+    "titulo": "Educación que transforma realidades.",
+    "entrada": "Diseñamos soluciones en educación virtual, tecnología educativa y consultoría para instituciones que quieren transformar cómo forman a su gente.",
+    "boton1": "Conversemos",
+    "boton2": "Conozca lo que hacemos →",
+    "detalle1": "**Desde 2018** en Perú",
+    "detalle2": "**EDUCULTEC**: 8 temporadas",
+    "detalle3": "Más de **70 episodios** desde 2024",
+    "detalle4": "¿Cómo aprendemos mejor?",
+    "detalle5": "Aulas virtuales",
+    "detalle6": "Investigar con sentido",
+    "detalle7": "Formación docente"
+  },
+  "loQueHacemos": {
+    "rotulo": "Lo que hacemos",
+    "titulo": "¿Qué necesita su institución?",
+    "texto1": "Acompañamos a universidades, empresas, organismos públicos y organizaciones sociales desde la idea hasta que su gente aprende.",
+    "subtitulo1": "Cursos virtuales",
+    "texto2": "Diseño y desarrollo de cursos y programas en línea.",
+    "subtitulo2": "Diseño instruccional",
+    "texto3": "Experiencias de aprendizaje que combinan pedagogía y tecnología.",
+    "subtitulo3": "Plataformas de aprendizaje",
+    "texto4": "Implementación de aulas virtuales y recursos educativos digitales.",
+    "subtitulo4": "Formación docente",
+    "texto5": "Talleres y programas para equipos docentes y corporativos.",
+    "subtitulo5": "Consultoría",
+    "texto6": "Innovación educativa y transformación digital, con acompañamiento cercano.",
+    "subtitulo6": "Investigación",
+    "texto7": "Acompañamiento en procesos de investigación y producción académica."
+  },
+  "porQueSair": {
+    "rotulo": "Por qué SAIR",
+    "titulo": "Nuestro nombre dice cómo trabajamos.",
+    "subtitulo1": "Soluciones",
+    "texto1": "Partimos de lo que su institución necesita resolver, no de una fórmula.",
+    "subtitulo2": "Académicas",
+    "texto2": "Somos educadores e investigadores: el rigor pedagógico guía cada decisión.",
+    "subtitulo3": "Innovadoras",
+    "texto3": "Usamos la tecnología actual, siempre al servicio de quienes aprenden.",
+    "subtitulo4": "Responsables",
+    "texto4": "Ponemos a las personas en el centro y cumplimos lo que prometemos."
+  },
+  "nuestraHistoria": {
+    "rotulo": "Nuestra historia",
+    "titulo": "Nacimos en una servilleta.",
+    "texto1": "En 2017, en Venezuela, cuatro amigos y profesionales de la educación soñaban con crear algo propio para poner su experiencia al servicio de la transformación educativa. Saúl tomó una servilleta y jugó con las iniciales de sus nombres: Saúl, Aimara, Ivonne y Ruth. Así nació SAIR.",
+    "texto2": "La migración llevó a cada uno por un camino distinto, pero el sueño se quedó. En 2018, Ivonne Harvey y Saúl Lugo constituyeron SAIR Consultores en Perú. Hoy desarrollamos proyectos educativos, soluciones tecnológicas, experiencias de aprendizaje y consultorías para instituciones de distintos sectores.",
+    "boton1": "Conozca nuestra historia, misión y visión →",
+    "item1": "Venezuela",
+    "item2": "México",
+    "item3": "Colombia",
+    "item4": "Perú",
+    "cita": "«SAIR nació de la amistad, del conocimiento compartido y de las ganas de hacer las cosas de manera diferente. La migración nos obligó a reinventarnos, pero también nos dio la oportunidad de demostrar que los sueños pueden cruzar fronteras.»",
+    "firma": "Ivonne Harvey y Saúl Lugo, cofundadores"
+  },
+  "comoTrabajamos": {
+    "rotulo": "Cómo trabajamos",
+    "titulo": "Acompañamos cada paso.",
+    "subtitulo1": "Escuchamos",
+    "texto1": "Entendemos a su institución, a su gente y lo que necesitan aprender.",
+    "subtitulo2": "Diseñamos",
+    "texto2": "Proponemos la solución pedagógica y tecnológica que mejor responde.",
+    "subtitulo3": "Implementamos",
+    "texto3": "Construimos cursos, plataformas y recursos, y los probamos con usted.",
+    "subtitulo4": "Acompañamos",
+    "texto4": "Formamos a su equipo y seguimos cerca mientras el proyecto crece."
+  },
+  "elPodcastDeSairConsultor": {
+    "rotulo": "El podcast de SAIR Consultores",
+    "titulo": "EDUCULTEC · Investigar con sentido",
+    "texto1": "Un espacio de conversación sobre la investigación como experiencia viva de descubrimiento y transformación, con investigadores de América Latina y España. Conducen la Dra. Ivonne Harvey y la Dra. Ruth Díaz Bello.",
+    "boton1": "Ver en YouTube",
+    "boton2": "Todos los episodios",
+    "dato1": "8",
+    "detalle1": "temporadas",
+    "dato2": "+70",
+    "detalle2": "episodios",
+    "dato3": "2024",
+    "detalle3": "primera temporada",
+    "dato4": "Jueves",
+    "detalle4": "episodio nuevo, en vivo"
+  },
+  "hemosTrabajadoJuntoA": {
+    "rotulo": "Hemos trabajado junto a",
+    "titulo": "Aliados que comparten el camino.",
+    "dato1": "CICSTEP",
+    "detalle1": "Aliado de EDUCULTEC",
+    "dato2": "Le Sphinx",
+    "detalle2": "Programa especial sobre IA, 2026",
+    "dato3": "Fundación Foro Reflexión Perú",
+    "detalle3": "Eventos académicos"
+  },
+  "conversemos": {
+    "rotulo": "Conversemos",
+    "titulo": "Cuéntenos qué quiere transformar.",
+    "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso."
+  },
+  "seo": {
+    "titulo": "SAIR Consultores · Educación que transforma realidades",
+    "descripcion": "SAIR Consultores: educación virtual, tecnología y consultoría para instituciones que quieren transformar cómo forman a su gente. Desde 2018, en Perú."
+  }
+}

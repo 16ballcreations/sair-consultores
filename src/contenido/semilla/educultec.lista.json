@@ -1,0 +1,870 @@
+{
+  "temporadas": {
+    "items": [
+      {
+        "id": "tm_0001",
+        "numero": "1",
+        "lema": "Discusión epistemológica desde los investigadores",
+        "lista": {
+          "tipo": "url",
+          "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5Jbdiwc2_fCxIlpXUZCOMsT"
+        },
+        "nota": ""
+      },
+      {
+        "id": "tm_0002",
+        "numero": "2",
+        "lema": "Discusión epistemológica desde los investigadores",
+        "lista": {
+          "tipo": "url",
+          "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5JjgtHJfbdbD0VdxTxweDFO"
+        },
+        "nota": ""
+      },
+      {
+        "id": "tm_0003",
+        "numero": "3",
+        "lema": "Discusión epistemológica desde los investigadores",
+        "lista": {
+          "tipo": "url",
+          "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5IGwR92QdqDAjIgsQ6oj_5C"
+        },
+        "nota": ""
+      },
+      {
+        "id": "tm_0004",
+        "numero": "4",
+        "lema": "Investigar con sentido: el rol de la epistemología",
+        "lista": {
+          "tipo": "url",
+          "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5KOLefU1k6BhJ_r20C5J1cJ"
+        },
+        "nota": ""
+      },
+      {
+        "id": "tm_0005",
+        "numero": "5",
+        "lema": "Investigar con sentido: el rol de la epistemología",
+        "lista": {
+          "tipo": "url",
+          "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5JLf5YfbCdlfzhPU0wAR8N5"
+        },
+        "nota": "El episodio 3 fue un programa especial con el Dr. Giuseppe Giannetto."
+      },
+      {
+        "id": "tm_0006",
+        "numero": "6",
+        "lema": "Investigar con sentido: el rol de la epistemología",
+        "lista": {
+          "tipo": "url",
+          "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5IYsV5vT2ZKKjGTBXc-sWpc"
+        },
+        "nota": "Cierra con dos programas especiales sobre inteligencia artificial."
+      },
+      {
+        "id": "tm_0007",
+        "numero": "7",
+        "lema": "Investigar con sentido: el rol de la epistemología",
+        "lista": {
+          "tipo": "url",
+          "valor": "https://www.youtube.com/playlist?list=PLySv3z_HzV5JT1CiaBmGjWEeC24ISwxqb"
+        },
+        "nota": ""
+      },
+      {
+        "id": "tm_0008",
+        "numero": "8",
+        "lema": "Investigar con sentido: el rol de la epistemología",
+        "lista": {
+          "tipo": "url",
+          "valor": "https://www.youtube.com/@sairconsultores/streams"
+        },
+        "nota": "Temporada en curso: episodio nuevo cada jueves."
+      }
+    ]
+  },
+  "episodios": {
+    "items": [
+      {
+        "id": "ep_0001",
+        "temporada": "1",
+        "numero": "1",
+        "fecha": "2024-05-09",
+        "invitado": "Dr. Ramón Uzcátegui",
+        "titulo": "",
+        "especial": "",
+        "video": "zfkBSY2ZKWQ"
+      },
+      {
+        "id": "ep_0002",
+        "temporada": "1",
+        "numero": "2",
+        "fecha": "2024-05-16",
+        "invitado": "Dra. Mercedes Reguant",
+        "titulo": "",
+        "especial": "",
+        "video": "Hhi9Jxf1Dds"
+      },
+      {
+        "id": "ep_0003",
+        "temporada": "1",
+        "numero": "3",
+        "fecha": "2024-05-23",
+        "invitado": "Mag. María D'Aubeterre",
+        "titulo": "",
+        "especial": "",
+        "video": "vLmBqmVzafg"
+      },
+      {
+        "id": "ep_0004",
+        "temporada": "1",
+        "numero": "4",
+        "fecha": "2024-06-06",
+        "invitado": "Lic. Gabriel Dumont",
+        "titulo": "",
+        "especial": "",
+        "video": "DVTu4FiuV9g"
+      },
+      {
+        "id": "ep_0005",
+        "temporada": "1",
+        "numero": "5",
+        "fecha": "2024-06-13",
+        "invitado": "Dr. Julio Cabero",
+        "titulo": "",
+        "especial": "",
+        "video": "42Zmzus8_Bs"
+      },
+      {
+        "id": "ep_0006",
+        "temporada": "1",
+        "numero": "6",
+        "fecha": "2024-06-20",
+        "invitado": "Dr. Fidias Arias-Odón",
+        "titulo": "",
+        "especial": "",
+        "video": "H4UKLVn8eu4"
+      },
+      {
+        "id": "ep_0007",
+        "temporada": "1",
+        "numero": "7",
+        "fecha": "2024-06-27",
+        "invitado": "Dr. Pablo Ríos Cabrera",
+        "titulo": "",
+        "especial": "",
+        "video": "5wd9GjXlVgM"
+      },
+      {
+        "id": "ep_0008",
+        "temporada": "1",
+        "numero": "8",
+        "fecha": "2024-07-04",
+        "invitado": "Dra. Marlene Fermín",
+        "titulo": "",
+        "especial": "",
+        "video": "r81ef0nf6wg"
+      },
+      {
+        "id": "ep_0009",
+        "temporada": "1",
+        "numero": "9",
+        "fecha": "2024-07-11",
+        "invitado": "Dr. Carlos Manterola",
+        "titulo": "",
+        "especial": "",
+        "video": "g5HzKzQ0NLc"
+      },
+      {
+        "id": "ep_0010",
+        "temporada": "1",
+        "numero": "10",
+        "fecha": "2024-07-18",
+        "invitado": "Dr. Tulio Ramírez",
+        "titulo": "",
+        "especial": "",
+        "video": "4nzvHMc0RBw"
+      },
+      {
+        "id": "ep_0011",
+        "temporada": "2",
+        "numero": "1",
+        "fecha": "2024-09-12",
+        "invitado": "Dr. Ramón Uzcátegui",
+        "titulo": "",
+        "especial": "",
+        "video": "GGDbwQLLt2w"
+      },
+      {
+        "id": "ep_0012",
+        "temporada": "2",
+        "numero": "2",
+        "fecha": "2024-09-19",
+        "invitado": "Mag. Wendy Guzmán",
+        "titulo": "",
+        "especial": "",
+        "video": "dM7zpCeM_bU"
+      },
+      {
+        "id": "ep_0013",
+        "temporada": "2",
+        "numero": "3",
+        "fecha": "2024-09-26",
+        "invitado": "Dra. Abigail Villagrán",
+        "titulo": "",
+        "especial": "",
+        "video": "WhzZOvT7XHk"
+      },
+      {
+        "id": "ep_0014",
+        "temporada": "2",
+        "numero": "4",
+        "fecha": "2024-10-10",
+        "invitado": "Dr. Tomás Páez",
+        "titulo": "",
+        "especial": "",
+        "video": "JE2OnmqFDe4"
+      },
+      {
+        "id": "ep_0015",
+        "temporada": "2",
+        "numero": "5",
+        "fecha": "2024-10-24",
+        "invitado": "Dr. Gustavo Hernández",
+        "titulo": "",
+        "especial": "",
+        "video": "F8XzSI8Obks"
+      },
+      {
+        "id": "ep_0016",
+        "temporada": "2",
+        "numero": "6",
+        "fecha": "2024-10-31",
+        "invitado": "Mag. Sandra Sequera",
+        "titulo": "",
+        "especial": "",
+        "video": "LmP8NwKXpHg"
+      },
+      {
+        "id": "ep_0017",
+        "temporada": "2",
+        "numero": "7",
+        "fecha": "2024-11-07",
+        "invitado": "Dr. Erick Landero-Olvera",
+        "titulo": "",
+        "especial": "",
+        "video": "A1sJFZaaG9E"
+      },
+      {
+        "id": "ep_0018",
+        "temporada": "2",
+        "numero": "8",
+        "fecha": "2024-11-14",
+        "invitado": "Dra. María Janeth Ríos",
+        "titulo": "",
+        "especial": "",
+        "video": "n1ooqMKlWT0"
+      },
+      {
+        "id": "ep_0019",
+        "temporada": "2",
+        "numero": "9",
+        "fecha": "2024-11-21",
+        "invitado": "Dr. Audy Salcedo",
+        "titulo": "",
+        "especial": "",
+        "video": "XNOsFRSk4v4"
+      },
+      {
+        "id": "ep_0020",
+        "temporada": "2",
+        "numero": "10",
+        "fecha": "2024-11-28",
+        "invitado": "Dr. José Miguel Cortáza",
+        "titulo": "",
+        "especial": "",
+        "video": "rSvJGJrYIcI"
+      },
+      {
+        "id": "ep_0021",
+        "temporada": "3",
+        "numero": "1",
+        "fecha": "2025-01-30",
+        "invitado": "Dr. Luis Bravo Jauregui",
+        "titulo": "",
+        "especial": "",
+        "video": "UEwFiK-tvwQ"
+      },
+      {
+        "id": "ep_0022",
+        "temporada": "3",
+        "numero": "2",
+        "fecha": "2025-02-06",
+        "invitado": "Mag. Pedro Ramírez",
+        "titulo": "",
+        "especial": "",
+        "video": "192h9HTHiDw"
+      },
+      {
+        "id": "ep_0023",
+        "temporada": "3",
+        "numero": "3",
+        "fecha": "2025-02-13",
+        "invitado": "Dra. Mercedes Torrado",
+        "titulo": "",
+        "especial": "",
+        "video": "I_SmTCoM6ws"
+      },
+      {
+        "id": "ep_0024",
+        "temporada": "3",
+        "numero": "4",
+        "fecha": "2025-02-20",
+        "invitado": "Dr. Tomás Straka",
+        "titulo": "",
+        "especial": "",
+        "video": "acEC9I26ggs"
+      },
+      {
+        "id": "ep_0025",
+        "temporada": "3",
+        "numero": "5",
+        "fecha": "2025-02-27",
+        "invitado": "Dra. Elvia Garduño",
+        "titulo": "",
+        "especial": "",
+        "video": "1g0u_6tzMrI"
+      },
+      {
+        "id": "ep_0026",
+        "temporada": "3",
+        "numero": "6",
+        "fecha": "2025-03-06",
+        "invitado": "Dr. Anthony Millán",
+        "titulo": "",
+        "especial": "",
+        "video": "XTxV2PcqcUA"
+      },
+      {
+        "id": "ep_0027",
+        "temporada": "3",
+        "numero": "7",
+        "fecha": "2025-03-13",
+        "invitado": "Mag. Moraima Guanipa",
+        "titulo": "",
+        "especial": "",
+        "video": "946xfvR5yfI"
+      },
+      {
+        "id": "ep_0028",
+        "temporada": "3",
+        "numero": "8",
+        "fecha": "2025-03-20",
+        "invitado": "Dra. Karla Martínez",
+        "titulo": "",
+        "especial": "",
+        "video": "PnRUdefx-AU"
+      },
+      {
+        "id": "ep_0029",
+        "temporada": "3",
+        "numero": "9",
+        "fecha": "2025-03-27",
+        "invitado": "Dr. Gustavo Mizraim",
+        "titulo": "",
+        "especial": "",
+        "video": "NH_7jzBtN9s"
+      },
+      {
+        "id": "ep_0030",
+        "temporada": "3",
+        "numero": "10",
+        "fecha": "2025-04-03",
+        "invitado": "Dr. Giuseppe Giannetto",
+        "titulo": "",
+        "especial": "",
+        "video": "9NnA8m1QHaA"
+      },
+      {
+        "id": "ep_0031",
+        "temporada": "4",
+        "numero": "1",
+        "fecha": "2025-05-08",
+        "invitado": "Dr. Benjamín Scharifker",
+        "titulo": "",
+        "especial": "",
+        "video": "f0AidLgFRgs"
+      },
+      {
+        "id": "ep_0032",
+        "temporada": "4",
+        "numero": "2",
+        "fecha": "2025-05-15",
+        "invitado": "Dr. Pedro Certad",
+        "titulo": "",
+        "especial": "",
+        "video": "qU2xPKaP0ns"
+      },
+      {
+        "id": "ep_0033",
+        "temporada": "4",
+        "numero": "3",
+        "fecha": "2025-05-22",
+        "invitado": "Dra. Paola Ochoa",
+        "titulo": "",
+        "especial": "",
+        "video": "58aX2wxTlzg"
+      },
+      {
+        "id": "ep_0034",
+        "temporada": "4",
+        "numero": "4",
+        "fecha": "2025-05-29",
+        "invitado": "Dr. Rafael Martínez",
+        "titulo": "",
+        "especial": "",
+        "video": "PoT8NziYqSo"
+      },
+      {
+        "id": "ep_0035",
+        "temporada": "4",
+        "numero": "5",
+        "fecha": "2025-06-05",
+        "invitado": "Dra. Idalia Cornieles",
+        "titulo": "",
+        "especial": "",
+        "video": "UZ4Q7SoHnQM"
+      },
+      {
+        "id": "ep_0036",
+        "temporada": "4",
+        "numero": "6",
+        "fecha": "2025-06-12",
+        "invitado": "Dr. Eduardo Barrios-Pérez",
+        "titulo": "",
+        "especial": "",
+        "video": "nfGU0w3_uzc"
+      },
+      {
+        "id": "ep_0037",
+        "temporada": "4",
+        "numero": "7",
+        "fecha": "2025-06-19",
+        "invitado": "Dr. Gerardo Lugo",
+        "titulo": "",
+        "especial": "",
+        "video": "2xuFARZc8Do"
+      },
+      {
+        "id": "ep_0038",
+        "temporada": "4",
+        "numero": "8",
+        "fecha": "2025-06-26",
+        "invitado": "Dr. Ricardo Azuaga",
+        "titulo": "",
+        "especial": "",
+        "video": "_vhc-tcgnVI"
+      },
+      {
+        "id": "ep_0039",
+        "temporada": "4",
+        "numero": "9",
+        "fecha": "2025-07-03",
+        "invitado": "Dr. Mariano Herrera",
+        "titulo": "",
+        "especial": "",
+        "video": "VE3IdxK2ThE"
+      },
+      {
+        "id": "ep_0040",
+        "temporada": "4",
+        "numero": "10",
+        "fecha": "2025-07-10",
+        "invitado": "Dr. Francesc Martínez-Olmo",
+        "titulo": "",
+        "especial": "",
+        "video": "u0_SdC6nJRg"
+      },
+      {
+        "id": "ep_0041",
+        "temporada": "5",
+        "numero": "1",
+        "fecha": "2025-09-18",
+        "invitado": "Dr. Diego Barragán",
+        "titulo": "",
+        "especial": "",
+        "video": "0HHc_g6_bVQ"
+      },
+      {
+        "id": "ep_0042",
+        "temporada": "5",
+        "numero": "2",
+        "fecha": "2025-09-25",
+        "invitado": "Dra. Nacarid Rodríguez",
+        "titulo": "",
+        "especial": "",
+        "video": "aCZxkcVT5MM"
+      },
+      {
+        "id": "ep_0043",
+        "temporada": "5",
+        "numero": "3",
+        "fecha": "2025-10-02",
+        "invitado": "Dr. Giuseppe Giannetto",
+        "titulo": "Cuando la investigación vence a la sombra",
+        "especial": "sí",
+        "video": "R818y_9y07w"
+      },
+      {
+        "id": "ep_0044",
+        "temporada": "5",
+        "numero": "4",
+        "fecha": "2025-10-09",
+        "invitado": "Dr. Rodolfo Iuliano",
+        "titulo": "",
+        "especial": "",
+        "video": "4rr8J6outXY"
+      },
+      {
+        "id": "ep_0045",
+        "temporada": "5",
+        "numero": "5",
+        "fecha": "2025-10-23",
+        "invitado": "Dr. Pedro Mayorga",
+        "titulo": "",
+        "especial": "",
+        "video": "vSLQeqtr9n8"
+      },
+      {
+        "id": "ep_0046",
+        "temporada": "5",
+        "numero": "6",
+        "fecha": "2025-10-30",
+        "invitado": "Dr. Rodrigo Matos",
+        "titulo": "",
+        "especial": "",
+        "video": "ipCDRlPjmm0"
+      },
+      {
+        "id": "ep_0047",
+        "temporada": "5",
+        "numero": "7",
+        "fecha": "2025-11-06",
+        "invitado": "Dr. Genaro Aguirre",
+        "titulo": "",
+        "especial": "",
+        "video": "2ZzRrg_r9To"
+      },
+      {
+        "id": "ep_0048",
+        "temporada": "5",
+        "numero": "8",
+        "fecha": "2025-11-13",
+        "invitado": "Dra. Aurora Lacueva",
+        "titulo": "",
+        "especial": "",
+        "video": "DSsPJen59_M"
+      },
+      {
+        "id": "ep_0049",
+        "temporada": "5",
+        "numero": "9",
+        "fecha": "2025-11-20",
+        "invitado": "Dr. Vladimiro Mujica",
+        "titulo": "",
+        "especial": "",
+        "video": "yApK1PSk0TM"
+      },
+      {
+        "id": "ep_0050",
+        "temporada": "5",
+        "numero": "10",
+        "fecha": "2025-11-27",
+        "invitado": "Mag. Zuleika Cevallos",
+        "titulo": "",
+        "especial": "",
+        "video": "rcCRJnsfPUM"
+      },
+      {
+        "id": "ep_0051",
+        "temporada": "6",
+        "numero": "1",
+        "fecha": "2026-01-22",
+        "invitado": "Mag. Ángel Alvarado",
+        "titulo": "",
+        "especial": "",
+        "video": "gfYdmmVZJDo"
+      },
+      {
+        "id": "ep_0052",
+        "temporada": "6",
+        "numero": "2",
+        "fecha": "2026-01-29",
+        "invitado": "Dra. Áide Maldonado",
+        "titulo": "",
+        "especial": "",
+        "video": "vqRr_X9mOqU"
+      },
+      {
+        "id": "ep_0053",
+        "temporada": "6",
+        "numero": "3",
+        "fecha": "2026-02-05",
+        "invitado": "Dra. Sary Levy",
+        "titulo": "",
+        "especial": "",
+        "video": "GdeC_s3r8LI"
+      },
+      {
+        "id": "ep_0054",
+        "temporada": "6",
+        "numero": "4",
+        "fecha": "2026-02-12",
+        "invitado": "Dr. Rafael Cortés",
+        "titulo": "",
+        "especial": "",
+        "video": "kAaw0scEYBI"
+      },
+      {
+        "id": "ep_0055",
+        "temporada": "6",
+        "numero": "5",
+        "fecha": "2026-02-19",
+        "invitado": "Dr. Claudio Rama",
+        "titulo": "",
+        "especial": "",
+        "video": "dWSbwpTXawQ"
+      },
+      {
+        "id": "ep_0056",
+        "temporada": "6",
+        "numero": "6",
+        "fecha": "2026-02-26",
+        "invitado": "Mag. Rita Ameli",
+        "titulo": "",
+        "especial": "",
+        "video": "yluUftm434g"
+      },
+      {
+        "id": "ep_0057",
+        "temporada": "6",
+        "numero": "7",
+        "fecha": "2026-03-05",
+        "invitado": "Dra. Silvia Friedman",
+        "titulo": "",
+        "especial": "",
+        "video": "bTx2o3o0s4c"
+      },
+      {
+        "id": "ep_0058",
+        "temporada": "6",
+        "numero": "8",
+        "fecha": "2026-03-12",
+        "invitado": "Dra. Pilar Folgueiras",
+        "titulo": "",
+        "especial": "",
+        "video": "H6hKTIxIiSY"
+      },
+      {
+        "id": "ep_0059",
+        "temporada": "6",
+        "numero": "9",
+        "fecha": "2026-03-19",
+        "invitado": "",
+        "titulo": "La IA y el análisis de información",
+        "especial": "sí",
+        "video": "G6ulZhD6XQU"
+      },
+      {
+        "id": "ep_0060",
+        "temporada": "6",
+        "numero": "10",
+        "fecha": "2026-03-26",
+        "invitado": "",
+        "titulo": "La IA y la discusión científica",
+        "especial": "sí",
+        "video": "kLbcEumajI8"
+      },
+      {
+        "id": "ep_0061",
+        "temporada": "7",
+        "numero": "1",
+        "fecha": "2026-05-07",
+        "invitado": "Dr. Sebastián Rodríguez",
+        "titulo": "",
+        "especial": "",
+        "video": "DyNBz8UR8tQ"
+      },
+      {
+        "id": "ep_0062",
+        "temporada": "7",
+        "numero": "2",
+        "fecha": "2026-05-14",
+        "invitado": "Mag. Ana Ragel",
+        "titulo": "",
+        "especial": "",
+        "video": "upozFL8H9uM"
+      },
+      {
+        "id": "ep_0063",
+        "temporada": "7",
+        "numero": "3",
+        "fecha": "2026-05-21",
+        "invitado": "Dr. Jorge Miranda",
+        "titulo": "",
+        "especial": "",
+        "video": "QDTqV5RRXA8"
+      },
+      {
+        "id": "ep_0064",
+        "temporada": "7",
+        "numero": "4",
+        "fecha": "2026-05-28",
+        "invitado": "Dra. Nora Ovelar",
+        "titulo": "",
+        "especial": "",
+        "video": "ALxCMugmLRg"
+      },
+      {
+        "id": "ep_0065",
+        "temporada": "7",
+        "numero": "5",
+        "fecha": "2026-06-04",
+        "invitado": "Dr. Juan Llanes Odoñez",
+        "titulo": "",
+        "especial": "",
+        "video": "EdSA8CbKeFA"
+      },
+      {
+        "id": "ep_0066",
+        "temporada": "7",
+        "numero": "6",
+        "fecha": "2026-06-11",
+        "invitado": "Dr. Timoteo Tobar",
+        "titulo": "",
+        "especial": "",
+        "video": "hVhl5qWzeMA"
+      },
+      {
+        "id": "ep_0067",
+        "temporada": "7",
+        "numero": "7",
+        "fecha": "2026-06-18",
+        "invitado": "Dr. Luis Pedro Morera",
+        "titulo": "",
+        "especial": "",
+        "video": "afC_nKjrodk"
+      },
+      {
+        "id": "ep_0068",
+        "temporada": "7",
+        "numero": "8",
+        "fecha": "2026-07-02",
+        "invitado": "Dra. Núria Manzano",
+        "titulo": "",
+        "especial": "",
+        "video": "A_CcbsAx3aU"
+      },
+      {
+        "id": "ep_0069",
+        "temporada": "7",
+        "numero": "9",
+        "fecha": "2026-07-09",
+        "invitado": "Lic. Luis Carlos Díaz",
+        "titulo": "",
+        "especial": "",
+        "video": "qoImaaOU9SA"
+      },
+      {
+        "id": "ep_0070",
+        "temporada": "7",
+        "numero": "10",
+        "fecha": "2026-07-16",
+        "invitado": "Dra. Elizabeth Sosa",
+        "titulo": "",
+        "especial": "",
+        "video": "64HXJnzFmOQ"
+      },
+      {
+        "id": "ep_0071",
+        "temporada": "8",
+        "numero": "1",
+        "fecha": "2026-09-17",
+        "invitado": "Dra. Micaela Choquehuanca",
+        "titulo": "",
+        "especial": "",
+        "video": "WEL1Y1MmTXg"
+      },
+      {
+        "id": "ep_0072",
+        "temporada": "8",
+        "numero": "2",
+        "fecha": "2026-09-24",
+        "invitado": "Ing. José María de Viana",
+        "titulo": "",
+        "especial": "",
+        "video": "QraGh5hzjQc"
+      },
+      {
+        "id": "ep_0073",
+        "temporada": "8",
+        "numero": "3",
+        "fecha": "2026-10-01",
+        "invitado": "Dr. Carlos Calatrava",
+        "titulo": "",
+        "especial": "",
+        "video": "gsSxQ5MwcAA"
+      },
+      {
+        "id": "ep_0074",
+        "temporada": "8",
+        "numero": "4",
+        "fecha": "2026-10-08",
+        "invitado": "Dr. José Ismael Peña",
+        "titulo": "",
+        "especial": "",
+        "video": "pPGZghElCqU"
+      },
+      {
+        "id": "ep_0075",
+        "temporada": "8",
+        "numero": "5",
+        "fecha": "2026-10-15",
+        "invitado": "Dr. Eleazar Narváez",
+        "titulo": "",
+        "especial": "",
+        "video": "CGEu5ynPSlA"
+      },
+      {
+        "id": "ep_0076",
+        "temporada": "8",
+        "numero": "6",
+        "fecha": "2026-10-22",
+        "invitado": "Dr. Juan Domingo Farnós",
+        "titulo": "",
+        "especial": "",
+        "video": "a7yjcp3wMkk"
+      },
+      {
+        "id": "ep_0077",
+        "temporada": "8",
+        "numero": "7",
+        "fecha": "2026-10-29",
+        "invitado": "Dra. Inés Quintero",
+        "titulo": "",
+        "especial": "",
+        "video": "B6GPCjxW4HI"
+      },
+      {
+        "id": "ep_0078",
+        "temporada": "8",
+        "numero": "8",
+        "fecha": "2026-11-05",
+        "invitado": "Prof. Carlos Colina",
+        "titulo": "",
+        "especial": "",
+        "video": "IKSulYB_xcE"
+      }
+    ]
+  }
+}

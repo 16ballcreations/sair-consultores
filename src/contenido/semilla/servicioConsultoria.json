@@ -1,0 +1,51 @@
+{
+  "portada": {
+    "rotulo": "Consultoría",
+    "titulo": "Una hoja de ruta para transformar cómo forma su institución.",
+    "entrada": "Le ayudamos a decidir qué cambiar, en qué orden y cómo saber si funciona. Y nos quedamos cerca mientras se implementa.",
+    "boton1": "Conversemos sobre consultoría"
+  },
+  "queIncluye": {
+    "rotulo": "Qué incluye",
+    "titulo": "Lo que hacemos con usted.",
+    "subtitulo1": "Diagnóstico",
+    "texto1": "Cómo forma hoy su institución: procesos, plataformas, equipos y resultados.",
+    "subtitulo2": "Hoja de ruta",
+    "texto2": "Prioridades y etapas realistas, con lo que cada una necesita.",
+    "subtitulo3": "Acompañamiento",
+    "texto3": "Reuniones de seguimiento y apoyo al equipo durante la implementación.",
+    "subtitulo4": "Indicadores",
+    "texto4": "Qué medir para saber si el cambio está dando resultado.",
+    "subtitulo5": "Para quién",
+    "item1": "Instituciones que inician su transformación digital",
+    "item2": "Equipos directivos que necesitan una mirada externa",
+    "item3": "Proyectos de innovación educativa que quieren ordenarse",
+    "subtitulo6": "Lo que recibe",
+    "texto5": "Un plan claro, acordado con su equipo, y alguien que lo acompaña a cumplirlo."
+  },
+  "comoLoTrabajamos": {
+    "rotulo": "Cómo lo trabajamos",
+    "titulo": "Acompañamos cada paso.",
+    "subtitulo1": "Escuchamos",
+    "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+    "subtitulo2": "Diseñamos",
+    "texto2": "Proponemos la solución y la acordamos con su equipo.",
+    "subtitulo3": "Implementamos",
+    "texto3": "Construimos, probamos con usted y ajustamos.",
+    "subtitulo4": "Acompañamos",
+    "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+  },
+  "otrosServicios": {
+    "rotulo": "Otros servicios",
+    "titulo": "Se combinan entre sí."
+  },
+  "hablamosDeConsultoria": {
+    "titulo": "¿Hablamos de consultoría?",
+    "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+    "boton1": "Conversemos"
+  },
+  "seo": {
+    "titulo": "Consultoría · SAIR Consultores",
+    "descripcion": "Consultoría: Innovación educativa y transformación digital, con acompañamiento cercano. SAIR Consultores."
+  }
+}

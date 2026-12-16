@@ -1,0 +1,51 @@
+{
+  "portada": {
+    "rotulo": "Plataformas de aprendizaje",
+    "titulo": "Un aula virtual que su gente sabe usar.",
+    "entrada": "Un aula virtual es el lugar en línea donde su equipo encuentra el curso, las tareas y al tutor. La elegimos, la configuramos y formamos a quienes la van a administrar.",
+    "boton1": "Conversemos sobre plataformas de aprendizaje"
+  },
+  "queIncluye": {
+    "rotulo": "Qué incluye",
+    "titulo": "Lo que hacemos con usted.",
+    "subtitulo1": "Elección de la plataforma",
+    "texto1": "Comparamos opciones según lo que su institución necesita y puede sostener.",
+    "subtitulo2": "Configuración",
+    "texto2": "Estructura de las aulas, roles, inscripciones e identidad visual de su institución.",
+    "subtitulo3": "Carga de cursos y recursos",
+    "texto3": "Montamos los cursos y los recursos digitales, y los probamos antes de abrir.",
+    "subtitulo4": "Formación a administradores y tutores",
+    "texto4": "Para que su equipo pueda operar la plataforma sin depender de nosotros.",
+    "subtitulo5": "Para quién",
+    "item1": "Instituciones que todavía no tienen aula virtual",
+    "item2": "Instituciones que tienen una plataforma y no la aprovechan",
+    "item3": "Programas que crecen y necesitan ordenar sus cursos en línea",
+    "subtitulo6": "Lo que recibe",
+    "texto5": "Un aula virtual funcionando, con su equipo formado para administrarla."
+  },
+  "comoLoTrabajamos": {
+    "rotulo": "Cómo lo trabajamos",
+    "titulo": "Acompañamos cada paso.",
+    "subtitulo1": "Escuchamos",
+    "texto1": "Entendemos a su institución, a su gente y lo que necesitan lograr.",
+    "subtitulo2": "Diseñamos",
+    "texto2": "Proponemos la solución y la acordamos con su equipo.",
+    "subtitulo3": "Implementamos",
+    "texto3": "Construimos, probamos con usted y ajustamos.",
+    "subtitulo4": "Acompañamos",
+    "texto4": "Formamos a su equipo y seguimos cerca mientras crece."
+  },
+  "otrosServicios": {
+    "rotulo": "Otros servicios",
+    "titulo": "Se combinan entre sí."
+  },
+  "hablamosDePlataformasDeA": {
+    "titulo": "¿Hablamos de plataformas de aprendizaje?",
+    "texto1": "Escríbanos y le respondemos para conversar sobre su proyecto. Sin compromiso.",
+    "boton1": "Conversemos"
+  },
+  "seo": {
+    "titulo": "Plataformas de aprendizaje · SAIR Consultores",
+    "descripcion": "Plataformas de aprendizaje: Implementación de aulas virtuales y recursos educativos digitales. SAIR Consultores."
+  }
+}

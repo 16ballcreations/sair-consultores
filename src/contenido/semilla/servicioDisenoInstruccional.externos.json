@@ -1,0 +1,8 @@
+{
+  "pie": {
+    "texto1": {
+      "valor": "Soluciones en educación virtual, tecnología educativa y consultoría para instituciones que quieren transformar cómo forman a su gente.",
+      "def": "texto({ etiqueta: \"Texto 1\", max: 188 })"
+    }
+  }
+}
