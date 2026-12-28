@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<title>Guía de marca para terceros · SAIR Consultores</title>
+<!-- Fuente del PDF public/marca/descargas/sair-consultores-guia-de-marca.pdf.
+     Para uso externo: solo lo que necesita quien nombra a SAIR o usa su logotipo.
+     Sale de MARCA.md: si cambia la guía, se cambia aquí y se vuelve a generar (ver marca-pdf/LEEME.md). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --violeta: #6C00B4; --noche: #2E0B52; --ciruela: #9B2588; --turquesa: #49A4AC; --tinta: #22162E;
+    --gris: #6B6177; --lienzo: #F7F3FB; --blanco: #FFFFFF; --turquesa-osc: #2F7F87; --turquesa-claro: #8FD6DB;
+    --borde: #E4DCEC; --degradado: linear-gradient(100deg, #2E0B52 0%, #6C00B4 55%, #9B2588 100%);
+    --f: "Plus Jakarta Sans", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { background: #888; font: 400 9.3pt/1.5 var(--f); color: var(--tinta); }
+  .hoja { width: 210mm; height: 297mm; background: var(--lienzo); position: relative; overflow: hidden;
+          padding: 15mm 17mm 13mm; display: flex; flex-direction: column; gap: 6mm; break-after: page; margin: 0 auto; }
+  .hoja:last-child { break-after: auto; }
+  .etiqueta { display: inline-block; font: 700 7.4pt/1 var(--f); letter-spacing: .12em; text-transform: uppercase;
+              color: #fff; background: var(--turquesa-osc); padding: 1.6mm 3mm; border-radius: 10mm; justify-self: start; }
+  .px { width: 13mm; color: var(--violeta); display: block; }
+  h1 { font: 800 34pt/1.06 var(--f); letter-spacing: -.01em; }
+  h2 { font: 800 21pt/1.12 var(--f); color: var(--noche); }
+  h3 { font: 700 10.5pt/1.3 var(--f); color: var(--noche); }
+  p { max-width: 150mm; }
+  .tenue { color: var(--gris); }
+  .cabeza { display: grid; gap: 3mm; }
+  .bloque { display: grid; grid-template-columns: 44mm 1fr; gap: 6mm; padding-top: 4mm; border-top: .3mm solid var(--borde); }
+  .bloque > div { display: grid; gap: 2.5mm; align-content: start; }
+  .pie { margin-top: auto; display: flex; justify-content: space-between; font-size: 7.5pt; color: var(--gris); padding-top: 3mm; border-top: .3mm solid var(--borde); }
+  table { width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+  th { text-align: left; font: 700 7.4pt/1.3 var(--f); letter-spacing: .1em; text-transform: uppercase; color: var(--gris); padding: 0 0 1.5mm; }
+  td { padding: 1.3mm 3mm 1.3mm 0; border-top: .3mm solid var(--borde); vertical-align: top; }
+  td.si { font-weight: 700; color: var(--noche); }
+  td.no { color: var(--gris); text-decoration: line-through; text-decoration-color: var(--ciruela); }
+  .cita { font: 500 11pt/1.42 var(--f); color: var(--noche); }
+  .tarjeta { background: var(--blanco); border-radius: 4mm; padding: 4mm 5mm; display: grid; gap: 1.5mm; }
+  ul.lista { list-style: none; display: grid; gap: 1.5mm; }
+  ul.lista li { padding-left: 4.5mm; position: relative; }
+  ul.lista li::before { content: ""; position: absolute; left: 0; top: 1.7mm; width: 2mm; height: 2mm; border-radius: .4mm; background: var(--turquesa); }
+  a { color: var(--violeta); text-decoration: none; font-weight: 700; }
+
+  /* portada */
+  .portada { background: var(--degradado); color: #fff; justify-content: space-between; }
+  .portada .etiqueta { background: rgb(255 255 255 / .16); }
+  .portada .logo { width: 62mm; display: block; }
+  .portada .px { color: var(--turquesa-claro); width: 16mm; }
+  .portada .entrada { font: 500 13pt/1.45 var(--f); color: #E7DDF2; max-width: 135mm; }
+  .indice { display: grid; gap: 2mm; font-size: 9pt; }
+  .indice li { list-style: none; display: flex; gap: 4mm; color: #E7DDF2; }
+  .indice b { color: var(--turquesa-claro); width: 6mm; }
+  .datos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; padding-top: 5mm; border-top: .3mm solid rgb(255 255 255 / .25); font-size: 8.5pt; }
+  .datos .t { font: 700 7.4pt/1 var(--f); letter-spacing: .12em; text-transform: uppercase; color: var(--turquesa-claro); }
+  .datos p:not(.t) { margin-top: 1.5mm; color: #E7DDF2; }
+
+  /* logotipo */
+  .versiones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) 28mm; gap: 3mm; }
+  .caja { border-radius: 3mm; height: 32mm; display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; }
+  .caja img { display: block; }
+  .caja.violeta { background: var(--violeta); }
+  .caja.noche { background: var(--noche); }
+  .caja.degradado { background: var(--degradado); }
+  .caja.clara { background: var(--blanco); border: .3mm dashed var(--borde); color: var(--gris); font-size: 7.4pt; line-height: 1.35; text-align: center; padding: 3mm; flex-direction: column; gap: 1.5mm; }
+  .caja .original { width: 100%; height: 100%; object-fit: cover; }
+  .caja .blanco { width: 74%; }
+  .version p { font-size: 7.8pt; color: var(--gris); margin-top: 1.5mm; }
+  .reserva { background: var(--violeta); border-radius: 3mm; padding: 5mm; display: flex; justify-content: center; }
+  .reserva div { outline: .3mm dashed var(--turquesa-claro); padding: 5.5mm; }   /* una «S» de aire: X ≈ 14 % del ancho del logotipo */
+  .reserva img { width: 38mm; display: block; }
+  .minimos { display: flex; gap: 6mm; flex-wrap: wrap; }
+  .minimos figure { display: grid; gap: 1mm; font-size: 7.8pt; color: var(--gris); }
+  .minimos b { font: 800 11pt/1.1 var(--f); color: var(--noche); white-space: nowrap; }
+  .mal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+  .mal figure { display: grid; gap: 1.5mm; font-size: 7.8pt; color: var(--gris); }
+  .mal .caja { height: 24mm; background: var(--violeta); }
+  .mal .caja img { height: 100%; }
+  .mal .caja::after { content: "×"; position: absolute; top: 1mm; right: 2mm; font: 800 13pt/1 var(--f); color: #FF5C7A; }
+  .mal figcaption b { color: var(--noche); }
+  .estirado img { transform: scaleX(1.5); }
+  .rotado img { transform: rotate(-14deg); }
+  .mal .caja.recoloreado { background: #2f3d06; }
+  .mal .caja.recoloreado img { filter: hue-rotate(150deg) saturate(1.4); }
+  .sombra img { filter: drop-shadow(1.2mm 1.2mm .6mm rgb(0 0 0 / .7)); }
+  .pixelado img { image-rendering: pixelated; }
+  .letra-mal { font: 400 15pt/1 Georgia, serif; letter-spacing: .06em; color: #fff; text-align: center; }
+  .letra-mal small { display: block; font-size: 6pt; letter-spacing: .3em; margin-top: 1mm; }
+  .caja.foto { background: linear-gradient(120deg, #6b5a4e, #b9a693 40%, #3d4a5c 70%, #d8c9b5); }
+
+  /* color y letra */
+  .colores { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm; }
+  .color .muestra { height: 18mm; border-radius: 3mm; display: flex; align-items: flex-end; padding: 2mm 2.5mm; font: 700 7.8pt/1 var(--f); }
+  .color dl { display: grid; grid-template-columns: auto 1fr; gap: .5mm 2mm; font-size: 7pt; margin-top: 1.6mm; }
+  .color dt { color: var(--gris); }
+  .color dd { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .degradado-muestra { height: 9mm; border-radius: 3mm; background: var(--degradado); }
+  .letra { background: var(--blanco); border-radius: 4mm; padding: 4mm 5mm; display: grid; grid-template-columns: auto 1fr; gap: 6mm; align-items: center; }
+  .letra .muestra { font: 800 26pt/1 var(--f); color: var(--noche); }
+  .letra .pesos { display: grid; gap: .8mm; font-size: 8.4pt; }
+  .contacto { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 6mm; font-size: 9pt; }
+  .contacto span { color: var(--gris); font-size: 7.8pt; display: block; }
+  .contacto .ancho { grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Portada -->
+<article class="hoja portada">
+  <div style="display:grid;gap:7mm">
+    <p class="etiqueta">Guía de marca para terceros · v1.1</p>
+    <img class="logo" src="../public/marca/descargas/sair-consultores-logotipo-blanco.png" alt="SAIR Consultores">
+  </div>
+  <div style="display:grid;gap:6mm">
+    <svg class="px" viewBox="0 0 44 30" aria-hidden="true" fill="currentColor"><rect x="0" y="19" width="10.5" height="10.5" rx=".6"/><rect x="13.5" y="8.1" width="11.25" height="21.4" rx=".6"/><rect x="24.5" y="18.9" width="10.15" height="10.6" rx=".6"/><rect x="27.5" y="0" width="16.2" height="15.75" rx=".6"/></svg>
+    <h1>Cómo nombrar a SAIR Consultores y usar su logotipo.</h1>
+    <p class="entrada">Para instituciones aliadas, clientes, medios y organizadores que presentan a SAIR, la citan o ponen su logotipo junto al suyo.</p>
+    <ol class="indice">
+      <li><b>01</b>Quiénes somos y cómo nos nombramos</li>
+      <li><b>02</b>El logotipo y el sello</li>
+      <li><b>03</b>Color, tipografía e imagen</li>
+      <li><b>04</b>Archivos y contacto</li>
+    </ol>
+  </div>
+  <div class="datos">
+    <div><p class="t">Versión</p><p>1.1 · diciembre de 2026. Lo marcado como propuesta espera la aprobación de SAIR.</p></div>
+    <div><p class="t">Archivos</p><p>Logotipo, sello y favicon en el manual de marca, sección Descargas.</p></div>
+    <div><p class="t">Para uso interno</p><p>El manual completo, con tono, redes y plantillas, en /marca/.</p></div>
+  </div>
+</article>
+
+<!-- 2 · Quiénes somos -->
+<article class="hoja">
+  <header class="cabeza">
+    <p class="etiqueta">01 · Quiénes somos</p>
+    <h2>Educadores que se volvieron empresa sin dejar de ser personas.</h2>
+  </header>
+
+  <div class="bloque">
+    <div><h3>Descripción</h3><p class="tenue">Textos oficiales: úsalos tal cual.</p></div>
+    <div>
+      <div class="tarjeta"><p class="etiqueta" style="background:var(--violeta)">Corta · bios, firmas, fichas</p><p class="cita">Soluciones en educación virtual, tecnología educativa y consultoría para instituciones que quieren transformar cómo forman a su gente.</p></div>
+      <div class="tarjeta"><p class="etiqueta" style="background:var(--violeta)">Media · programas, notas, presentaciones</p><p class="cita" style="font-size:9.8pt;line-height:1.42">SAIR Consultores diseña soluciones innovadoras en educación, tecnología y consultoría. Acompañamos a universidades, empresas, organismos públicos y organizaciones sociales a crear experiencias de aprendizaje que ponen a las personas en el centro. Nacimos en 2017 de la amistad de cuatro educadores venezolanos y, desde 2018, trabajamos desde Perú con instituciones públicas y privadas.</p></div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Cómo nos nombramos</h3><p class="tenue">«SAIR Consultores», en texto normal: ni todo en mayúsculas ni con la razón social.</p></div>
+    <div>
+      <table>
+        <tr><th>Qué</th><th>Así sí</th><th>Así no</th></tr>
+        <tr><td>La empresa</td><td class="si">SAIR Consultores</td><td class="no">SAIR CONSULTORES, Sair consultores, Grupo SAIR</td></tr>
+        <tr><td>El significado</td><td class="si">Soluciones Académicas Innovadoras y Responsables</td><td></td></tr>
+        <tr><td>Razón social</td><td class="si">SAIR Consultores E.I.R.L.</td><td>Solo en facturas y contratos</td></tr>
+        <tr><td>Fundación</td><td class="si">Desde 2018</td><td class="no">Más de X años</td></tr>
+        <tr><td>Fundadores</td><td class="si">Ivonne Harvey y Saúl Lugo, cofundadores</td><td class="no">CEO, gerenta</td></tr>
+        <tr><td>Cargo de Ivonne</td><td class="si">Dra. Ivonne Harvey, fundadora y gerente general</td><td class="no">CEO de SAIR</td></tr>
+        <tr><td>El podcast</td><td class="si">EDUCULTEC, el podcast de SAIR Consultores</td><td class="no">Educultec, #EDUCULTEC</td></tr>
+        <tr><td>Episodios</td><td class="si">Temporada 8, episodio 3 · T8-03</td><td class="no">8.ª Temporada, 8va.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>La empresa y sus personas</h3></div>
+    <div>
+      <ul class="lista">
+        <li>Lo que hace SAIR lleva el logotipo de SAIR. Los logros, títulos y cátedras de Ivonne Harvey son suyos y van con su propia marca.</li>
+        <li>En una pieza de SAIR no va la foto de una persona en lugar del logotipo.</li>
+        <li>Si citan a los cofundadores, la cita va completa y sin cambiar palabras.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer class="pie"><span>SAIR Consultores · Guía de marca para terceros · v1.1</span><span>2</span></footer>
+</article>
+
+<!-- 3 · Logotipo -->
+<article class="hoja">
+  <header class="cabeza">
+    <p class="etiqueta">02 · El logotipo y el sello</p>
+    <h2>El logotipo de siempre, sin tocarlo.</h2>
+  </header>
+
+  <div class="bloque">
+    <div><h3>Versiones</h3><p class="tenue">El logotipo no se teclea ni se redibuja: se usan los archivos originales.</p></div>
+    <div class="versiones">
+      <div class="version"><div class="caja violeta"><img class="original" src="../public/marca/descargas/sair-consultores-logotipo-violeta.jpg" alt=""></div><p><b>Principal.</b> Blanco sobre violeta SAIR, con su fondo.</p></div>
+      <div class="version"><div class="caja degradado"><img class="blanco" src="../public/marca/descargas/sair-consultores-logotipo-blanco.png" alt=""></div><p><b>Blanco.</b> Sobre violeta, violeta noche o el degradado.</p></div>
+      <div class="version"><div class="caja clara"><span>Ciruela con los píxeles en turquesa, para fondos claros.</span><b>En preparación</b></div><p><b>Clara.</b> Mientras llega, sobre fondo claro va la principal, con su fondo.</p></div>
+      <div class="version"><div class="caja" style="background:var(--violeta)"><img src="../public/marca/descargas/sair-consultores-sello.svg" alt="" style="width:100%"></div><p><b>Sello.</b> Favicon y avatar. Propuesta.</p></div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Área de reserva y tamaños mínimos</h3><p class="tenue">X es la altura de la «S».</p></div>
+    <div style="grid-template-columns:auto 1fr;gap:6mm;align-items:center">
+      <div class="reserva"><div><img src="../public/marca/descargas/sair-consultores-logotipo-blanco.png" alt=""></div></div>
+      <div style="display:grid;gap:3.5mm">
+        <p>Una X de aire alrededor. Junto a logos de aliados, la misma distancia entre uno y otro y los dos a la misma altura visual.</p>
+        <div class="minimos">
+          <figure><b>120 px · 30 mm</b>Completo</figure>
+          <figure><b>8 mm</b>Sello impreso</figure>
+        </div>
+        <p class="tenue" style="font-size:8pt">El archivo de hoy mide 900 px: no se amplía por encima de eso. El vector está en preparación.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Lo que no se hace</h3></div>
+    <div class="mal">
+      <figure><div class="caja estirado"><img src="../public/marca/descargas/sair-consultores-logotipo-violeta.jpg" class="jpg" alt=""></div><figcaption><b>Estirado.</b> Siempre en proporción.</figcaption></figure>
+      <figure><div class="caja rotado"><img src="../public/marca/descargas/sair-consultores-logotipo-violeta.jpg" class="jpg" alt=""></div><figcaption><b>Rotado.</b> Siempre horizontal.</figcaption></figure>
+      <figure><div class="caja recoloreado"><img src="../public/marca/descargas/sair-consultores-logotipo-violeta.jpg" class="jpg" alt=""></div><figcaption><b>Recoloreado.</b> Solo violeta, el degradado o la versión clara.</figcaption></figure>
+      <figure><div class="caja sombra" style="background:var(--noche)"><img class="blanco" src="../public/marca/descargas/sair-consultores-logotipo-blanco.png" alt="" style="height:auto;width:60%"></div><figcaption><b>Con sombra o contorno.</b> Sin efectos.</figcaption></figure>
+      <figure><div class="caja"><div class="letra-mal">SAIR<small>CONSULTORES</small></div></div><figcaption><b>Reescrito con otra letra.</b> El logotipo no se teclea.</figcaption></figure>
+      <figure><div class="caja foto"><img class="blanco" src="../public/marca/descargas/sair-consultores-logotipo-blanco.png" alt="" style="height:auto;width:60%"></div><figcaption><b>Sobre una foto con detalle,</b> sin una capa del degradado.</figcaption></figure>
+    </div>
+  </div>
+
+  <footer class="pie"><span>SAIR Consultores · Guía de marca para terceros · v1.1</span><span>3</span></footer>
+</article>
+
+<!-- 4 · Color, letra, imagen, contacto -->
+<article class="hoja">
+  <header class="cabeza">
+    <p class="etiqueta">03 · Color, tipografía e imagen</p>
+    <h2>El violeta es la marca; el turquesa, la acción.</h2>
+  </header>
+
+  <div class="bloque">
+    <div><h3>Color</h3><p class="tenue">Fondos claros y mucho violeta; el turquesa, poco y para lo que se hace.</p></div>
+    <div>
+      <div class="colores">
+        <div class="color"><div class="muestra" style="background:var(--violeta);color:#fff">Violeta SAIR</div><dl><dt>HEX</dt><dd>#6C00B4</dd><dt>RGB</dt><dd>108 · 0 · 180</dd><dt>CMYK</dt><dd>40 · 100 · 0 · 29</dd></dl></div>
+        <div class="color"><div class="muestra" style="background:var(--noche);color:#fff">Violeta noche</div><dl><dt>HEX</dt><dd>#2E0B52</dd><dt>RGB</dt><dd>46 · 11 · 82</dd><dt>CMYK</dt><dd>44 · 87 · 0 · 68</dd></dl></div>
+        <div class="color"><div class="muestra" style="background:var(--ciruela);color:#fff">Ciruela</div><dl><dt>HEX</dt><dd>#9B2588</dd><dt>RGB</dt><dd>155 · 37 · 136</dd><dt>CMYK</dt><dd>0 · 76 · 12 · 39</dd></dl></div>
+        <div class="color"><div class="muestra" style="background:var(--turquesa);color:var(--noche)">Turquesa</div><dl><dt>HEX</dt><dd>#49A4AC</dd><dt>RGB</dt><dd>73 · 164 · 172</dd><dt>CMYK</dt><dd>58 · 5 · 0 · 33</dd></dl></div>
+      </div>
+      <div class="degradado-muestra"></div>
+      <p class="tenue" style="font-size:8pt">El degradado firma va de izquierda a derecha: violeta noche, violeta SAIR y ciruela. Texto en tinta #22162E, nunca negro puro; fondo lienzo #F7F3FB o blanco. CMYK aproximado: para imprimir, se valida con una prueba de color.</p>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Tipografía</h3><p class="tenue">Una familia libre, en Google Fonts.</p></div>
+    <div class="letra">
+      <span class="muestra">Plus Jakarta Sans</span>
+      <div class="pesos"><span><b style="font-weight:800">800</b> títulos · <b>700</b> subtítulos y botones</span><span><b style="font-weight:500">500</b> destacados · 400 texto</span><span class="tenue">Sin ella: Montserrat para títulos y Arial para texto.</span></div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <div><h3>Imágenes</h3></div>
+    <div>
+      <ul class="lista">
+        <li>Fotos reales de SAIR, su equipo y sus sesiones, con permiso de quienes aparecen y el crédito del fotógrafo.</li>
+        <li>Nada de fotos de banco, cerebros, circuitos ni birretes volando para hablar de SAIR.</li>
+        <li>Sobre una foto con texto o con el logotipo, una capa del degradado al 80 %.</li>
+      </ul>
+    </div>
+  </div>
+
+  <header class="cabeza" style="margin-top:1mm"><p class="etiqueta">04 · Archivos y contacto</p></header>
+  <div class="bloque">
+    <div><h3>Dónde están</h3></div>
+    <div class="contacto">
+      <p class="ancho"><span>Logotipo, sello y favicon</span><a href="https://sair-consultores.16ballcreations.workers.dev/marca/#logotipo-descargas">sair-consultores.16ballcreations.workers.dev/marca</a></p>
+      <p><span>Correo</span><a href="mailto:ivonneharvey@gmail.com">ivonneharvey@gmail.com</a></p>
+      <p><span>WhatsApp</span><a href="https://wa.me/51927174877">+51 927 174 877</a></p>
+      <p><span>YouTube · EDUCULTEC</span><a href="https://www.youtube.com/@sairconsultores">youtube.com/@sairconsultores</a></p>
+      <p><span>Si dudas</span>Pregunta antes de publicar: respondemos dentro de un día hábil.</p>
+    </div>
+  </div>
+
+  <footer class="pie"><span>SAIR Consultores · Guía de marca para terceros · v1.1 · diciembre de 2026</span><span>4</span></footer>
+</article>
+
+</body>
+</html>

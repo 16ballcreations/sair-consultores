@@ -86,6 +86,13 @@ main { margin-left: var(--indice); }
 .portada-logo { width: min(360px, 70%); border-radius: var(--r-tarjeta); box-shadow: 0 12px 40px rgb(0 0 0 / .25); }
 .display { font: 800 clamp(48px, 8vw, 96px)/1 var(--sair-fuente); letter-spacing: -.02em; }
 .portada .px { --px-ancho: 64px; color: var(--sair-turquesa-claro); }
+/* descargas */
+.descargas { display: flex; flex-wrap: wrap; gap: var(--e-12, 12px); align-items: center; }
+.archivos { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--e-8); font-size: 15px; }
+.archivos li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; padding: 10px 0; border-top: 1px solid var(--sair-borde); }
+.archivos li span { min-width: 240px; color: var(--sair-gris); }
+.archivos a { font-weight: 700; }
+.hoja:not(.blanca) .archivos a { color: var(--sair-violeta); }  /* turquesa oscuro sobre lienzo no llega a 4,5 */
 .portada-datos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--e-32); padding-top: var(--e-32); border-top: 1px solid rgb(255 255 255 / .25); }
 .portada-datos p:not(.etiqueta) { margin-top: 6px; }
 
