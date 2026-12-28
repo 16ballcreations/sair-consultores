@@ -1,6 +1,30 @@
-# Despliegue en Cloudflare (cuando haya cuenta y dominio)
+# Despliegue en Cloudflare
 
-El sitio ya está montado sobre **Modularity · Vitrina** (`16bc-plataforma` v0.5.3), en la rama `main`. Se probó en local y **todavía no está publicado**: falta la cuenta de Cloudflare de SAIR y su dominio. Mientras tanto, GitHub Pages sigue publicando la propuesta estática desde la rama `propuesta`, que está congelada.
+Publicado el 28 dic 2026 sobre **Modularity · Vitrina** (`16bc-plataforma` v0.5.3), desde la rama `main`, en la **cuenta de 16 Ball**:
+
+- Sitio: https://sair-consultores.16ballcreations.workers.dev (provisional, con `noindex`)
+- Panel: `/admin` (no abre hasta poner la clave)
+- Base `sair-consultores` (D1) y almacén `sair-consultores-medios` (R2)
+
+GitHub Pages sigue mostrando la propuesta anterior desde la rama `propuesta`, que está congelada.
+
+## Publicar cambios
+
+```powershell
+npm run build
+```
+
+```powershell
+npx wrangler deploy
+```
+
+Los cambios de textos en `src/contenido/semilla/` **no** pisan lo que ya está en la base: `contenido-sembrar --remoto` solo agrega los bloques que falten. Un texto ya cargado se cambia en el panel, o con `--forzar pagina.bloque` (esto sí borra lo editado en ese bloque).
+
+La clave del panel la escribe quien administre; no se comparte por chat:
+
+```powershell
+npx 16bc-plataforma poner-clave sair-consultores --produccion
+```
 
 ## Qué cambió respecto a la versión estática
 
@@ -26,10 +50,18 @@ El sitio ya está montado sobre **Modularity · Vitrina** (`16bc-plataforma` v0.
   - lo que pinta `educultec.js` (último episodio y cifras);
   - la firma de 16 Ball Creations.
 
-## Pasos, con la cuenta de SAIR
+## Pasar el sitio a la cuenta de SAIR
 
-1. `npx wrangler login` con la cuenta de SAIR.
-2. Crear la base y el bucket:
+El dominio tiene que estar en la **misma cuenta** de Cloudflare que el sitio.
+
+1. Pedir que nadie edite en el panel mientras se hace el cambio.
+2. Exportar los textos de la cuenta de 16 Ball:
+
+   ```powershell
+   npx wrangler d1 export sair-consultores --remote --output tmp/sair-consultores.sql
+   ```
+
+3. Entrar con la cuenta de destino (`npx wrangler login`) y crear la base y el almacén:
 
    ```powershell
    npx wrangler d1 create sair-consultores
@@ -39,23 +71,21 @@ El sitio ya está montado sobre **Modularity · Vitrina** (`16bc-plataforma` v0.
    npx wrangler r2 bucket create sair-consultores-medios
    ```
 
-   Poner el `database_id` en `wrangler.jsonc`.
-3. En `astro.config.mjs`, poner el dominio en `site` y en `marca.dominio`.
-4. Aplicar las migraciones y cargar los textos:
+   Poner el `database_id` nuevo en `wrangler.jsonc`.
+4. Cargar los textos exportados (traen también las tablas: no hay que aplicar migraciones ni sembrar):
 
    ```powershell
-   npx wrangler d1 migrations apply sair-consultores --remote
+   npx wrangler d1 execute sair-consultores --remote --file tmp/sair-consultores.sql
    ```
 
-   ```powershell
-   npx 16bc-plataforma contenido-sembrar --remoto
-   ```
-
-5. La clave del panel: `npx 16bc-plataforma poner-clave sair-consultores --produccion`. La escribe quien administre; no se comparte por chat.
-6. Publicar: `npm run build` y luego `npx wrangler deploy`.
-7. **Dominio:** en Cloudflare, Workers → `sair-consultores` → Settings → Domains & Routes → agregar el dominio.
-8. **Indexación:** cuando SAIR apruebe la propuesta, quitar `noindex` de las páginas y del `robots`.
-9. **GitHub Pages:** dejar en `propuesta` una página que redirija al dominio nuevo, para que los enlaces que ya se compartieron no se rompan, por ejemplo el del sitio de Ivonne Harvey.
+5. Copiar las imágenes subidas desde el panel, si las hay, de un almacén al otro.
+6. Agregar el dominio a la cuenta y ponerlo en `astro.config.mjs` (`site` y `marca.dominio`). Cambiar también:
+   - `og:image`, en `src/pages/index.astro`: hoy apunta a GitHub Pages.
+   - La dirección del sitio en el manual, `public/marca/index.html`.
+7. Publicar y volver a poner la clave del panel (ver «Publicar cambios»).
+8. **Dominio:** en Cloudflare, Workers → `sair-consultores` → Settings → Domains & Routes → agregar el dominio.
+9. **Indexación:** cuando SAIR apruebe la propuesta, quitar `noindex` de las páginas y del `robots`.
+10. **GitHub Pages:** dejar en `propuesta` una página que redirija al dominio nuevo, para que los enlaces que ya se compartieron no se rompan.
 
 ## Probar en local
 

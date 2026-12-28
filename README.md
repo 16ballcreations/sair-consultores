@@ -14,7 +14,7 @@ Astro sobre **Modularity · Vitrina**, con HTML y CSS propios.
 - `main`: el sitio vigente, sobre **Modularity · Vitrina** (Astro + `16bc-plataforma`). **Aquí se trabaja.**
 - `propuesta`: la versión estática anterior, congelada. GitHub Pages publica desde ahí. No se edita.
 
-Los cambios de `main` se ven en local hasta que se despliegue en Cloudflare: ver [`DESPLIEGUE.md`](DESPLIEGUE.md).
+`main` se publica en https://sair-consultores.16ballcreations.workers.dev con `npx wrangler deploy`: ver [`DESPLIEGUE.md`](DESPLIEGUE.md).
 
 ## Estructura
 
