@@ -52,6 +52,10 @@ npx 16bc-plataforma poner-clave sair-consultores --produccion
 
 ## Pasar el sitio a la cuenta de SAIR
 
+El repositorio también pasa a la cuenta de GitHub de SAIR (transferirlo desde 16ballcreations, o crearlo en su
+cuenta y subir `main` y `propuesta`). Después, actualizar la tabla «Dónde vive cada cosa» de la skill
+(`.claude/skills/sair-consultores-web/SKILL.md`) y `AGENTS.md` con las direcciones nuevas.
+
 El dominio tiene que estar en la **misma cuenta** de Cloudflare que el sitio.
 
 1. Pedir que nadie edite en el panel mientras se hace el cambio.

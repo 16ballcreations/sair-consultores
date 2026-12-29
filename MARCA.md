@@ -2,9 +2,9 @@
 
 Manual de marca v1.1, propuesta de 16 Ball Creations, noviembre de 2026. Reemplaza a la guía v1.0 (`/guia/`)
 y es la base del sitio y de todo lo que salga después: redes, propuestas, presentaciones, EDUCULTEC.
-Manual visual: `marca/index.html`. Lo marcado **(propuesta)** espera la aprobación de Ivonne Harvey y Saúl Lugo.
+Manual visual: `public/marca/index.html`. Lo marcado **(propuesta)** espera la aprobación de Ivonne Harvey y Saúl Lugo.
 
-Precedencia: este archivo y sus tokens (`assets/css/sair.css`) > las instrucciones de cualquier skill > lo que ya
+Precedencia: este archivo y sus tokens (`public/assets/css/sair.css`) > las instrucciones de cualquier skill > lo que ya
 está publicado. Si el sitio contradice la guía, la guía tiene razón, pero no se corrige solo: se señala a 16 Ball.
 
 ## De dónde sale
@@ -71,7 +71,7 @@ logo de SAIR no va en sus perfiles personales.
   (mínimo 48 px · 12 mm). Debajo de eso, el sello.
 - **Nunca:** deformarlo, rotarlo, cambiarle los colores, agregarle sombras o contornos, ponerlo sobre fotos con
   detalle sin una capa del degradado, redibujarlo con otra tipografía, usar capturas o imágenes pixeladas.
-- **Archivo actual:** `assets/img/logo-sair-violeta.jpg` (900 px, con fondo). Se usa mientras llega el vector;
+- **Archivo actual:** `public/assets/img/logo-sair-violeta.jpg` (900 px, con fondo). Se usa mientras llega el vector;
   no se amplía por encima de 900 px.
 
 ## Sello (propuesta)
@@ -79,7 +79,7 @@ logo de SAIR no va en sus perfiles personales.
 Los cuatro píxeles del logotipo, blancos sobre un cuadrado violeta SAIR, en una retícula de 64. Va donde el
 logotipo no cabe: favicon (SVG; PNG de 16, 32, 48 y 180 px), avatar de EDUCULTEC y marca de agua (esquina
 inferior derecha, 8 % del lado corto, opacidad 80 %). En los perfiles de SAIR la foto sigue siendo el logotipo
-completo. Archivo: `assets/img/marca/sello.svg`. Mínimo impreso: 8 mm.
+completo. Archivo: `public/assets/img/marca/sello.svg`. Mínimo impreso: 8 mm.
 
 ## Color
 
@@ -187,7 +187,7 @@ las demás, con borde violeta o solo texto. Sombra única: `--sombra`. Espacios 
 | Usuario en redes (propuesta) | @sairconsultores en todas las redes | @sairconsultores_eirl |
 | Fundación | Desde 2018 (idea en 2017, constituida en Perú en 2018) | «Más de X años» |
 | Fundadores | Ivonne Harvey y Saúl Lugo, cofundadores | CEO, gerenta |
-| Cargo de Ivonne | Dra. Ivonne Harvey, fundadora y gerente general | CEO de SAIR, gerenta general |
+| Cargo de Ivonne | Dra. Ivonne Harvey, cofundadora y gerente general | CEO de SAIR, gerenta general |
 | El podcast | EDUCULTEC, el podcast de SAIR Consultores | #EDUCULTEC como nombre, Educultec, letras decorativas |
 | Lema del podcast | Investigar con sentido | — |
 | Temporadas | Temporada 8, episodio 3 · en títulos: T8-03 | 8.ª Temporada, 8va. Temporada |
@@ -228,6 +228,8 @@ las demás, con borde violeta o solo texto. Sombra única: `--sombra`. Espacios 
 - Nombre visible «SAIR Consultores», usuario @sairconsultores (propuesta), foto de perfil = logotipo
   principal, portada = degradado + lema + píxeles (nunca la foto de una persona), bio = descripción corta + web,
   enlaces revisados cada mes, un solo teléfono y un solo correo de la empresa en todas.
+- **Pendiente:** SAIR aún no entrega ese correo ni ese teléfono. Mientras tanto, el sitio publica el correo y el
+  WhatsApp de Ivonne Harvey, por decisión de SAIR. Cuando lleguen, se cambian en el sitio y en las redes.
 - **Formato:** 4:5 (1080 × 1350 px) en el feed; 9:16 en historias y reels, con el texto dentro de la zona
   central 4:5; 16:9 (1280 × 720) en miniaturas de YouTube.
 - **Ritmo de la cuadrícula:** servicio o proyecto, EDUCULTEC, persona o comunidad, y vuelta a empezar. Nunca
@@ -243,10 +245,12 @@ público · logros personales como de la empresa · cifras, años o clientes sin
 
 ## Archivos
 
-- `assets/css/sair.css`: tokens de color, tipografía, espacio y formas, componentes base y los píxeles.
-- `assets/img/logo-sair-violeta.jpg`: logotipo principal (provisional, 900 px).
-- `assets/img/marca/sello.svg`: sello de píxeles (propuesta).
-- Pendientes: logotipo principal y claro en SVG, versión reducida, sello en PNG.
+- `public/assets/css/sair.css`: tokens de color, tipografía, espacio y formas, componentes base y los píxeles.
+- `public/assets/img/logo-sair-violeta.jpg`: logotipo principal (provisional, 900 px).
+- `public/assets/img/marca/sello.svg`: sello de píxeles (propuesta).
+- `public/marca/descargas/`: logotipo (JPG violeta y PNG blanco provisionales), sello y favicon para descargar,
+  y la guía para terceros en PDF (su fuente está en `marca-pdf/`).
+- Pendientes: logotipo principal y claro en SVG, versión reducida.
 
 ## Cambios
 

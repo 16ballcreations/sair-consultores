@@ -9,8 +9,8 @@ import { contenido } from '16bc-plataforma/contenido';
 
 export const prerender = false;
 
-/* El mismo texto que tenía el archivo estático (se conserva para que el JSON sea idéntico). */
-const LEEME = "Episodios de EDUCULTEC, por temporada. Para agregar uno nuevo, añade un objeto al final de 'episodios' de la temporada en curso (video = el código que va después de watch?v= en YouTube). Fuente: canal de YouTube de SAIR Consultores, revisado el 6 de noviembre de 2026.";
+/* Nota para quien abra el JSON: de dónde sale y dónde se edita. */
+const LEEME = "Episodios de EDUCULTEC, por temporada. Se arma solo desde el panel (/admin → EDUCULTEC → Episodios y Temporadas): no se edita a mano. video = el código que va después de watch?v= en YouTube.";
 
 export const GET: APIRoute = async (ctx) => {
   const leer = (b: string) => contenido(ctx as never, 'educultec' as never, b as never) as Promise<any>;

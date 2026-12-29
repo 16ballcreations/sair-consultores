@@ -1,5 +1,5 @@
 /* SAIR Consultores · página de EDUCULTEC: lee assets/data/educultec.json y pinta las temporadas en pestañas
-   (la más reciente abierta), el episodio más reciente y las cifras. Para agregar un episodio, se edita el JSON. */
+   (la más reciente abierta), el episodio más reciente y las cifras. Los episodios se editan en el panel (/admin → EDUCULTEC); el JSON se arma solo. */
 (function(){
   "use strict";
   var MESES = ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
