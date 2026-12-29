@@ -7,6 +7,7 @@ preparados por [16 Ball Creations](https://16ballcreations.com).
 - Manual de marca: https://sair-consultores.16ballcreations.workers.dev/marca/ (v1.1, propuesta), con descargas y la guía para terceros en PDF
 - Guía en texto: [`MARCA.md`](MARCA.md). **Manda sobre todo lo demás**
 - Para agentes (Claude, Copilot, Cursor…): [`AGENTS.md`](AGENTS.md) y la skill `.claude/skills/sair-consultores-web/`
+- La skill también se descarga en el panel (`/admin` → Asistente): el ZIP se arma en cada publicación con la skill, `MARCA.md` y los tokens (`src/pages/admin/asistente/`).
 
 La versión de GitHub Pages (https://16ballcreations.github.io/sair-consultores/) es la propuesta estática anterior,
 congelada en la rama `propuesta`.
